@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-11-28T20:15:42+00:00",
+  "synthetic": false,
+  "n_wards": 250,
+  "wards_sha1": "52cd3332cb09a3a2",
+  "years": [
+    2024,
+    2025,
+    2026
+  ],
+  "season": "04-01 to 06-15",
+  "max_cloud_pct": 30,
+  "landsat_scene_count": 30,
+  "landsat_scene_ids": [
+    "LC08_L2SP_146040_20240425_02_T1",
+    "LC08_L2SP_146040_20240527_02_T1",
+    "LC08_L2SP_146040_20260415_02_T1",
+    "LC08_L2SP_146040_20260517_02_T1",
+    "LC08_L2SP_146041_20240527_02_T1",
+    "LC08_L2SP_146041_20250412_02_T1",
+    "LC08_L2SP_146041_20250428_02_T1",
+    "LC08_L2SP_146041_20250514_02_T1",
+    "LC08_L2SP_146041_20260415_02_T1",
+    "LC08_L2SP_146041_20260517_02_T1",
+    "LC08_L2SP_147040_20240518_02_T1",
+    "LC08_L2SP_147040_20240603_02_T1",
+    "LC08_L2SP_147040_20250403_02_T1",
+    "LC08_L2SP_147040_20250521_02_T1",
+    "LC08_L2SP_147040_20260422_02_T1",
+    "LC08_L2SP_147040_20260609_02_T1",
+    "LC09_L2SP_146040_20240417_02_T1",
+    "LC09_L2SP_146040_20250404_02_T1",
+    "LC09_L2SP_146040_20260423_02_T1",
+    "LC09_L2SP_146040_20260525_02_T1",
+    "LC09_L2SP_146041_20240519_02_T1",
+    "LC09_L2SP_146041_20250404_02_T1",
+    "LC09_L2SP_146041_20250420_02_T1",
+    "LC09_L2SP_146041_20250607_02_T1",
+    "LC09_L2SP_146041_20260423_02_T1",
+    "LC09_L2SP_146041_20260509_02_T1",
+    "LC09_L2SP_147040_20240408_02_T1",
+    "LC09_L2SP_147040_20240424_02_T1",
+    "LC09_L2SP_147040_20240526_02_T1",
+    "LC09_L2SP_147040_20260414_02_T1"
+  ],
+  "sources": [
+    {
+      "name": "Landsat 8/9 Collection 2 Level-2 (USGS)",
+      "used_for": "land-surface temperature, NDVI, NDBI",
+      "via": "Microsoft Planetary Computer"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "used_for": "land-cover percentages",
+      "via": "Microsoft Planetary Computer"
+    },
+    {
+      "name": "Copernicus DEM GLO-30",
+      "used_for": "elevation and slope (surface model)",
+      "via": "Microsoft Planetary Computer"
+    },
+    {
+      "name": "Delhi MCD ward boundaries (data/raw/delhi_wards.geojson - see data/raw/README.md)",
+      "used_for": "zones",
+      "via": "GSDL Delhi / OpenCity"
+    }
+  ]
+}

@@ -1,0 +1,890 @@
+facility_id,facility_type,name,latitude,longitude,source
+OSM-hospital-node10049931203,hospital,HOD Karkardooma - House Of Diagnostics,28.6470935,77.3020999,OpenStreetMap
+OSM-hospital-node10050566955,hospital,HOD Ashok Vihar - House Of Diagnostics,28.6956326,77.1874885,OpenStreetMap
+OSM-hospital-node10050577769,hospital,HOD Rajouri Garden - House Of Diagnostics,28.6484714,77.1204602,OpenStreetMap
+OSM-hospital-node1014267009,hospital,Ayurvedic Mental Hospital,28.7237864,77.1497987,OpenStreetMap
+OSM-hospital-node10172949256,hospital,al-shifa,28.5570345,77.2929977,OpenStreetMap
+OSM-hospital-node10264783705,hospital,Oncoplus Hospital,28.5697622,77.2267424,OpenStreetMap
+OSM-hospital-node10314282871,hospital,SITE,28.5764608,77.0675724,OpenStreetMap
+OSM-hospital-node10760856283,hospital,Vardayani Charitable Multi-Speciality Hospital,28.7221086,77.171616,OpenStreetMap
+OSM-hospital-node10768316749,hospital,Anand Maya Multi Speciality Hospital,28.7299137,77.1600821,OpenStreetMap
+OSM-hospital-node10810651871,hospital,Mahajan Hospital,28.7183028,77.1710383,OpenStreetMap
+OSM-hospital-node10855344964,hospital,Parnami Orthopaedic Hospital,28.7136327,77.1734502,OpenStreetMap
+OSM-hospital-node10901094701,hospital,Shanti Kumud Hospital,28.7176383,77.1701132,OpenStreetMap
+OSM-hospital-node10945664767,hospital,Guru Harkrishan Polyclinic Bangla Sahib,28.6267693,77.2092035,OpenStreetMap
+OSM-hospital-node11054290005,hospital,ESIC Hospital,28.7273448,77.126818,OpenStreetMap
+OSM-hospital-node11238406906,hospital,Patel Hospital,28.6308656,77.2783314,OpenStreetMap
+OSM-hospital-node11242142952,hospital,JNU Health Centre,28.5495066,77.1676082,OpenStreetMap
+OSM-hospital-node11242951123,hospital,Hans Charitable Hospital,28.7002703,77.2083671,OpenStreetMap
+OSM-hospital-node1135148185,hospital,Sukhda Hospital,28.5469254,77.2445375,OpenStreetMap
+OSM-hospital-node11690527372,hospital,KK SURGICAL CENTRE,28.6925868,77.292098,OpenStreetMap
+OSM-hospital-node11690556040,hospital,TYGAI DIAGNOSTIC CENTER,28.6913354,77.2913592,OpenStreetMap
+OSM-hospital-node11690583075,hospital,INDIAN BAGHEERA VETERINARY HOSPITAL,28.6944964,77.2921256,OpenStreetMap
+OSM-hospital-node11690592604,hospital,BHARAT VIKAS PARISHAD(FREE EYE CAMP),28.6885897,77.2917846,OpenStreetMap
+OSM-hospital-node11690597440,hospital,MIND BRAIN & MENTAL HOSPITAL,28.6904216,77.2916753,OpenStreetMap
+OSM-hospital-node11693517909,hospital,MAHALAKSHMI HOSPITAL,28.6892732,77.2986283,OpenStreetMap
+OSM-hospital-node11696904640,hospital,DUKH NIWARAN MEDICAL CENTER,28.6865598,77.2902512,OpenStreetMap
+OSM-hospital-node11697720523,hospital,Aakash Hospital,28.6053767,77.0536459,OpenStreetMap
+OSM-hospital-node11698355649,hospital,Injury Centre,28.6063225,77.0526152,OpenStreetMap
+OSM-hospital-node11698562244,hospital,Saroj Medical Institute,28.7340712,77.1390604,OpenStreetMap
+OSM-hospital-node11698678806,hospital,BR Healthcare Rohini,28.7443866,77.1196309,OpenStreetMap
+OSM-hospital-node11775278179,hospital,Indian Cancer Institute,28.5483823,77.2419692,OpenStreetMap
+OSM-hospital-node11868133252,hospital,Airport Health Organization,28.5445057,77.115956,OpenStreetMap
+OSM-hospital-node11916134027,hospital,Ravi Nursing Home,28.6172493,77.0305823,OpenStreetMap
+OSM-hospital-node11982201439,hospital,IndraGandhi ESI HOSPITAL,28.6665679,77.3110943,OpenStreetMap
+OSM-hospital-node12046096383,hospital,Ambedkar Nagar Hospital,28.5223965,77.2383804,OpenStreetMap
+OSM-hospital-node12052451552,hospital,Banwari Lal Charitable Trust Diagnostic Centre,28.6420044,77.2042941,OpenStreetMap
+OSM-hospital-node12441108176,hospital,Kasturba Hospital,28.6485447,77.2385223,OpenStreetMap
+OSM-hospital-node12464971286,hospital,Under Construction Hospital,28.6336658,77.061634,OpenStreetMap
+OSM-hospital-node12647113752,hospital,Apollo Fertility,28.5964346,77.0400311,OpenStreetMap
+OSM-hospital-node1305481210,hospital,Ram Lal Kundan Lal Orthopaedic Hospital,28.6179569,77.2866841,OpenStreetMap
+OSM-hospital-node1305488151,hospital,Dr. Shyama Prasad Mukherjee Chest Hospital,28.6140205,77.2898985,OpenStreetMap
+OSM-hospital-node13077719600,hospital,Dr. Shroff Charity Eye Hospital,28.6459381,77.242051,OpenStreetMap
+OSM-hospital-node13131402843,hospital,Medical Room,28.583431,77.1538641,OpenStreetMap
+OSM-hospital-node13146724914,hospital,Tyagi Hospital,28.7187985,77.1681742,OpenStreetMap
+OSM-hospital-node13508394262,hospital,SRG Speciality Hospital,28.6706849,77.1794945,OpenStreetMap
+OSM-hospital-node13536544392,hospital,Malik Radix,28.6353257,77.2881381,OpenStreetMap
+OSM-hospital-node13664118559,hospital,Shanti Nursing Home,28.6190345,77.2856275,OpenStreetMap
+OSM-hospital-node13664462520,hospital,Dr. Batra's Clinic,28.5288731,77.2557006,OpenStreetMap
+OSM-hospital-node13665255268,hospital,Shanti Medical Centre,28.619157,77.2855408,OpenStreetMap
+OSM-hospital-node13816044078,hospital,Ariston Multispeciality Hospital,28.5379869,77.2482605,OpenStreetMap
+OSM-hospital-node13887018882,hospital,Dr Sarita Jaiswal,28.6026654,77.3140801,OpenStreetMap
+OSM-hospital-node13891280201,hospital,PUSHPANJAL hospital,28.6803024,77.085012,OpenStreetMap
+OSM-hospital-node13930769734,hospital,Sant Nirankari Health City (SNHC),28.7242334,77.2028697,OpenStreetMap
+OSM-hospital-node13945738977,hospital,Infirmary,28.6414623,77.299997,OpenStreetMap
+OSM-hospital-node13950434366,hospital,Nulife Multi Specialty Hospital,28.7008293,77.2086357,OpenStreetMap
+OSM-hospital-node13997784676,hospital,Unnamed hospital,28.5683579,77.2171554,OpenStreetMap
+OSM-hospital-node14013885968,hospital,Diabetes & Hormone Clinic,28.535271,77.294414,OpenStreetMap
+OSM-hospital-node14017751395,hospital,Unnamed hospital,28.5647216,77.2447463,OpenStreetMap
+OSM-hospital-node14017793419,hospital,Pristyn Care Elantis,28.5650215,77.2477571,OpenStreetMap
+OSM-hospital-node1528713073,hospital,Sujan Mohinder Singh Hospital,28.5629027,77.2685753,OpenStreetMap
+OSM-hospital-node1811342226,hospital,PHC Ujjwa,28.5702527,76.9041305,OpenStreetMap
+OSM-hospital-node2318172256,hospital,Goyal MRI & Diagnostic Centre,28.5647144,77.1893283,OpenStreetMap
+OSM-hospital-node2429361211,hospital,MGS Hospital,28.6739027,77.1346394,OpenStreetMap
+OSM-hospital-node2429361264,hospital,Maharaja Agrasen Hospital,28.6740586,77.1340566,OpenStreetMap
+OSM-hospital-node2445479220,hospital,A One Hospital,28.67882,77.0981158,OpenStreetMap
+OSM-hospital-node2885181536,hospital,Majeedia Hospital,28.5148169,77.2518253,OpenStreetMap
+OSM-hospital-node3067834623,hospital,Somdatt Medical,28.6293605,77.276622,OpenStreetMap
+OSM-hospital-node3265210135,hospital,Krypton Global Health,28.638646,77.0732307,OpenStreetMap
+OSM-hospital-node3947460096,hospital,Surbhi hospital,28.6491348,77.2164415,OpenStreetMap
+OSM-hospital-node3954631321,hospital,Tamish,28.699593,77.1045409,OpenStreetMap
+OSM-hospital-node4234968791,hospital,Chandiwala Institute of Eye,28.544205,77.2659895,OpenStreetMap
+OSM-hospital-node4328150391,hospital,Pushpawati Singhania Hospital and Research Institute,28.53312,77.2254277,OpenStreetMap
+OSM-hospital-node4475061192,hospital,Savera Hospital,28.6884962,77.1222079,OpenStreetMap
+OSM-hospital-node4481183892,hospital,Gamca,28.5703187,77.2369366,OpenStreetMap
+OSM-hospital-node4511567590,hospital,Asha kiran mental hospital,28.7028126,77.0958863,OpenStreetMap
+OSM-hospital-node4574632989,hospital,Unnamed hospital,28.6438892,77.1387433,OpenStreetMap
+OSM-hospital-node4739903522,hospital,Sharp Sight Center,28.6403964,77.2934473,OpenStreetMap
+OSM-hospital-node4859968811,hospital,Bhagat Chandra Hospital,28.5934549,77.0816478,OpenStreetMap
+OSM-hospital-node4927143358,hospital,Adiva Hospital,28.5583994,77.2064208,OpenStreetMap
+OSM-hospital-node5121928126,hospital,Guru Harkishan Hospital,28.5821004,77.2641583,OpenStreetMap
+OSM-hospital-node5246751221,hospital,Sir Ganga Ram Kolmet Hospital,28.643492,77.187296,OpenStreetMap
+OSM-hospital-node5253691568,hospital,Cygnus Orthocare Hospital,28.5460823,77.1973263,OpenStreetMap
+OSM-hospital-node5276893421,hospital,Apollo Spectra Hospitals,28.5555937,77.2412436,OpenStreetMap
+OSM-hospital-node5277289181,hospital,Max Multi Speciality Centre,28.5434575,77.214298,OpenStreetMap
+OSM-hospital-node5331323944,hospital,Balhara's Le Cure Hospital,28.5097683,77.2014454,OpenStreetMap
+OSM-hospital-node5369815822,hospital,Mangalam Hospital,28.6228832,77.2966806,OpenStreetMap
+OSM-hospital-node5372989287,hospital,Fortis C-DOC Hospital,28.5469888,77.2494873,OpenStreetMap
+OSM-hospital-node5534273697,hospital,Tirath Ram Hospital,28.666922,77.3178057,OpenStreetMap
+OSM-hospital-node5544380960,hospital,Doctor Rajendra Prasad Centre for Opthalmic Sciences,28.5667966,77.2088857,OpenStreetMap
+OSM-hospital-node5595955621,hospital,Safdarjung H back gate,28.5663672,77.207556,OpenStreetMap
+OSM-hospital-node5663496120,hospital,ESIC Hospital,28.5143778,77.2815719,OpenStreetMap
+OSM-hospital-node5758573849,hospital,City Hospital,28.6439995,77.1912841,OpenStreetMap
+OSM-hospital-node5799040150,hospital,Rural Medical Centre,28.5158966,77.1965361,OpenStreetMap
+OSM-hospital-node6012565041,hospital,Institute of Brain and Spine,28.5656044,77.2442543,OpenStreetMap
+OSM-hospital-node6075069485,hospital,Saral Diagnostics,28.6944136,77.1287968,OpenStreetMap
+OSM-hospital-node6134780515,hospital,Sama Hospital,28.5544846,77.2270262,OpenStreetMap
+OSM-hospital-node6243446986,hospital,Apollo,28.5403869,77.2829628,OpenStreetMap
+OSM-hospital-node6257609191,hospital,National Institute of TB and Respiratory Diseases,28.529118,77.1900425,OpenStreetMap
+OSM-hospital-node632050626,hospital,Base Hospital Delhi Cantt,28.6082403,77.1366732,OpenStreetMap
+OSM-hospital-node6385672562,hospital,Narang Hospital,28.6460854,77.0980297,OpenStreetMap
+OSM-hospital-node6411571309,hospital,Manchanda Hospital,28.4943675,77.1836992,OpenStreetMap
+OSM-hospital-node6465991440,hospital,Paschim Vihar West,28.67852,77.0997686,OpenStreetMap
+OSM-hospital-node6466294311,hospital,World Brain Center Hospital,28.6121754,77.0886731,OpenStreetMap
+OSM-hospital-node6475002025,hospital,Max Medcentre,28.5645418,77.2399229,OpenStreetMap
+OSM-hospital-node6490310065,hospital,Mehta Hospital,28.523344,77.2312921,OpenStreetMap
+OSM-hospital-node6507350887,hospital,Unnamed hospital,28.6581566,77.1940384,OpenStreetMap
+OSM-hospital-node6771396260,hospital,Diyos,28.5660178,77.1946519,OpenStreetMap
+OSM-hospital-node6779419616,hospital,Aakash Hospital,28.5350359,77.2148651,OpenStreetMap
+OSM-hospital-node6991430266,hospital,Saras Hospital,28.4871984,77.3124513,OpenStreetMap
+OSM-hospital-node6993927573,hospital,"Sunrise Hospital, Faridabad",28.5769233,77.2660263,OpenStreetMap
+OSM-hospital-node7009267020,hospital,Mata Sumitra Devi Hospital,28.5779214,77.0239288,OpenStreetMap
+OSM-hospital-node7099811528,hospital,Metro Hospital and Heart Institute,28.5647231,77.2437868,OpenStreetMap
+OSM-hospital-node7130306819,hospital,AIIMS Emergency,28.567441,77.2096335,OpenStreetMap
+OSM-hospital-node7138493125,hospital,CRPF Composite Hospital,28.6390663,76.9572897,OpenStreetMap
+OSM-hospital-node7138493132,hospital,Doctor Grover's Nursing Home,28.6284133,77.1469129,OpenStreetMap
+OSM-hospital-node7138493140,hospital,Sushruta Trauma Centre,28.6797783,77.2283852,OpenStreetMap
+OSM-hospital-node7138493141,hospital,Bharti Nursingh Home,28.5874217,77.0702439,OpenStreetMap
+OSM-hospital-node7138493147,hospital,Dr B R Sur Homoeopathic Medical college and Hospital,28.5862718,77.1684265,OpenStreetMap
+OSM-hospital-node7138493151,hospital,Orthoplus Hospital,28.6139007,76.976352,OpenStreetMap
+OSM-hospital-node7138493167,hospital,"Vardhman Mahavir Medical College (VMMC) & Safdarjung Hospital, New Delhi",28.5685701,77.2064068,OpenStreetMap
+OSM-hospital-node7138493169,hospital,Prem Chiktsa Kendra,28.5739982,77.1773627,OpenStreetMap
+OSM-hospital-node7138493179,hospital,Shree Dhanvantri Hospital,28.6121179,76.9756046,OpenStreetMap
+OSM-hospital-node7138493193,hospital,Kalawati Saran Children's Hospital,28.6357652,77.2110664,OpenStreetMap
+OSM-hospital-node7138493195,hospital,"Sports Injury Centre, Safdarjung Hospital (Part of SJH), New Delhi",28.5681531,77.2054264,OpenStreetMap
+OSM-hospital-node7138493196,hospital,Maulana Azad Institute of Dental Sciences,28.6371532,77.236999,OpenStreetMap
+OSM-hospital-node7138493199,hospital,Divya Prastha Hospital,28.5862424,77.0875445,OpenStreetMap
+OSM-hospital-node7138493201,hospital,Attar Sain Jain Hospital,28.6821792,77.1502237,OpenStreetMap
+OSM-hospital-node7138493204,hospital,Satyawadi Raja Harish Chander Hospital,28.840596,77.1032565,OpenStreetMap
+OSM-hospital-node7138493205,hospital,Charak Palika Hospital NDMC,28.5853147,77.1770243,OpenStreetMap
+OSM-hospital-node7138493206,hospital,Kesar Nursing Home Dabri,28.6089466,77.1008845,OpenStreetMap
+OSM-hospital-node7138493229,hospital,Chacha Nehru Bal Chikitsalaya,28.653163,77.268342,OpenStreetMap
+OSM-hospital-node7138493234,hospital,Maharishi Valmiki Hospital,28.775826,77.048597,OpenStreetMap
+OSM-hospital-node7138493235,hospital,Medeor Hospital,28.5964391,77.0457328,OpenStreetMap
+OSM-hospital-node7138493238,hospital,Shakuntla Nursing Home Sagarpur,28.6081283,77.0952919,OpenStreetMap
+OSM-hospital-node7138493242,hospital,Malik Maternity Home and Surgical Centre,28.6154991,76.982911,OpenStreetMap
+OSM-hospital-node7138493248,hospital,"Government Hospital, Jawalapuri",28.674566,77.080093,OpenStreetMap
+OSM-hospital-node7138493258,hospital,Central Hospital (Northern Railways),28.6365867,77.2173905,OpenStreetMap
+OSM-hospital-node7138493264,hospital,Singhal Hospital Palam Colony,28.5882997,77.0887312,OpenStreetMap
+OSM-hospital-node7138493273,hospital,Doctors Diagnostic Centre Najafgarh,28.6145619,76.9844782,OpenStreetMap
+OSM-hospital-node7138534287,hospital,Lady Hardinge Medical College & Associated Hospitals,28.634138,77.212909,OpenStreetMap
+OSM-hospital-node7138534296,hospital,Free Maternity & Child Welfare Centeri,28.6472649,77.2308534,OpenStreetMap
+OSM-hospital-node7138534301,hospital,Kaya Kalp Hospital,28.7305663,77.2100401,OpenStreetMap
+OSM-hospital-node7138534302,hospital,Sunder Lal Jain Eye Hospital,28.6495013,77.2098206,OpenStreetMap
+OSM-hospital-node7138534304,hospital,Aman Medical Centre,28.5216502,77.1812935,OpenStreetMap
+OSM-hospital-node7138534309,hospital,Navjeevan Nursing Home,28.653289,77.2780809,OpenStreetMap
+OSM-hospital-node7138534310,hospital,Kasturba Hospital,28.649831,77.2359282,OpenStreetMap
+OSM-hospital-node7138534315,hospital,Mayur Medicare Center,28.6060579,77.2933797,OpenStreetMap
+OSM-hospital-node7138534316,hospital,Sukhmani Hospital,28.5597233,77.2005001,OpenStreetMap
+OSM-hospital-node7138534317,hospital,Vardaan Hospital,28.5372268,77.2149447,OpenStreetMap
+OSM-hospital-node7138534318,hospital,VMMC & SAFDARJANG HOSPITAL,28.5686672,77.2067292,OpenStreetMap
+OSM-hospital-node7138534325,hospital,Leekha Nursing Home,28.5520278,77.2080381,OpenStreetMap
+OSM-hospital-node7138534327,hospital,Kukreja Hospital,28.6092197,77.2948507,OpenStreetMap
+OSM-hospital-node7138534328,hospital,Bhagwati Hospital,28.5241613,77.1788654,OpenStreetMap
+OSM-hospital-node7138534337,hospital,Sparsh Mother & child care hospital,28.6801482,77.1945449,OpenStreetMap
+OSM-hospital-node7138534339,hospital,Medeor Hospital,28.5374555,77.1810712,OpenStreetMap
+OSM-hospital-node7138534340,hospital,NGO Lok Kalyan Samiti,28.629808,77.2387009,OpenStreetMap
+OSM-hospital-node7138534345,hospital,Parmarth Mission Hospital,28.6810176,77.1979673,OpenStreetMap
+OSM-hospital-node7138534358,hospital,Aruna Asaf Ali Government Hospital,28.6697661,77.2178501,OpenStreetMap
+OSM-hospital-node7138534363,hospital,Raj Rani Hospital,28.6138358,77.3233982,OpenStreetMap
+OSM-hospital-node7138534364,hospital,Dr. N. C. Joshi Memorial Hospital,28.6529654,77.1994853,OpenStreetMap
+OSM-hospital-node7138534366,hospital,Malhotra Nursing Home,28.6197989,77.3039095,OpenStreetMap
+OSM-hospital-node7138534367,hospital,Shree Jeewan Hospital,28.6579998,77.1943948,OpenStreetMap
+OSM-hospital-node7138534368,hospital,Mohan Eye Institute,28.6431266,77.1906871,OpenStreetMap
+OSM-hospital-node7138534372,hospital,Navjoyti Eye Centre,28.6435226,77.2424612,OpenStreetMap
+OSM-hospital-node7138534373,hospital,Mahesh Hospital,28.6264544,77.3023362,OpenStreetMap
+OSM-hospital-node7138534382,hospital,Jag Pravesh Chandra Hospital,28.6764665,77.262937,OpenStreetMap
+OSM-hospital-node7138534385,hospital,Healing Touch Hospital,28.5427709,77.2073754,OpenStreetMap
+OSM-hospital-node7138534387,hospital,Gouri Hospital Ltd,28.6796305,77.20819,OpenStreetMap
+OSM-hospital-node7138534388,hospital,Malik Nursing Home,28.6094473,77.3343703,OpenStreetMap
+OSM-hospital-node7138534389,hospital,Sanjivini Nursing Home,28.6814911,77.2007198,OpenStreetMap
+OSM-hospital-node7138534392,hospital,Sharma Medical Center,28.6494565,77.209831,OpenStreetMap
+OSM-hospital-node7138534395,hospital,Sunil Hospital and Nursing Home,28.5358718,77.2091623,OpenStreetMap
+OSM-hospital-node7138534401,hospital,Mohan Nursing Home & Hospital,28.702744,77.267766,OpenStreetMap
+OSM-hospital-node7138534407,hospital,Vibhu Nursing Home,28.5347579,77.2083916,OpenStreetMap
+OSM-hospital-node7138534411,hospital,Satyam Medical Centre,28.5412998,77.1864475,OpenStreetMap
+OSM-hospital-node7138534416,hospital,Tirath Ram Shah Hospital,28.6708223,77.2162565,OpenStreetMap
+OSM-hospital-node7138534434,hospital,Sankhwar Hospital,28.6151295,77.3237989,OpenStreetMap
+OSM-hospital-node7138534435,hospital,Neera Eye Centre,28.6424432,77.2427645,OpenStreetMap
+OSM-hospital-node7138534440,hospital,Mahavir International Eye Hospital,28.6598583,77.2157522,OpenStreetMap
+OSM-hospital-node7138534441,hospital,Nazar Kanwar Surana Hospital,28.6752381,77.1907591,OpenStreetMap
+OSM-hospital-node7138632121,hospital,Savitri Hospital,28.686033,77.1471281,OpenStreetMap
+OSM-hospital-node7138632123,hospital,MH Haiderpur,28.7235001,77.1515703,OpenStreetMap
+OSM-hospital-node7138632124,hospital,Kuber Hospital,28.6900528,77.1357109,OpenStreetMap
+OSM-hospital-node7138632125,hospital,Children & Maternity Centre,28.7334154,77.1261114,OpenStreetMap
+OSM-hospital-node7138632128,hospital,"Max Multi Speciality Centre, Pitampura",28.6931702,77.1517793,OpenStreetMap
+OSM-hospital-node7138632131,hospital,Dr BD Attam Hospital and Medical Research Centre,28.6960546,77.1734959,OpenStreetMap
+OSM-hospital-node7138632132,hospital,Fortis Bloom,28.5287785,77.2437938,OpenStreetMap
+OSM-hospital-node7138632133,hospital,Gupta Nursing Home,28.6759254,77.2876085,OpenStreetMap
+OSM-hospital-node7138632136,hospital,Kamaal Nursing Home,28.6798998,77.2718597,OpenStreetMap
+OSM-hospital-node7138632137,hospital,Muni Maya Ram Jain Hospital,28.700019,77.141187,OpenStreetMap
+OSM-hospital-node7138632142,hospital,jp memorial,28.6845119,77.3296536,OpenStreetMap
+OSM-hospital-node7138632143,hospital,Medha Hospital,28.7045697,77.1449278,OpenStreetMap
+OSM-hospital-node7138632145,hospital,Sai Charitable Dispensary & Nursing Home,28.6893425,77.3003113,OpenStreetMap
+OSM-hospital-node7138632146,hospital,Saroj Hospital,28.7061564,77.1290461,OpenStreetMap
+OSM-hospital-node7138632150,hospital,MCD Maternity Government Hospital,28.7113776,77.1176777,OpenStreetMap
+OSM-hospital-node7138632152,hospital,Arora Nursing Home,28.7141757,77.1528872,OpenStreetMap
+OSM-hospital-node7138632155,hospital,Jiwan Charitable Hospital,28.6897352,77.0858096,OpenStreetMap
+OSM-hospital-node7138632156,hospital,Karala Government Hospital,28.7321173,77.037425,OpenStreetMap
+OSM-hospital-node7138632162,hospital,Government Hospital,28.668361,77.277492,OpenStreetMap
+OSM-hospital-node7138632164,hospital,Jeevan Jyoti Hospital,28.5223738,77.2855634,OpenStreetMap
+OSM-hospital-node7138632165,hospital,Chandiwala Hospital Shahdara,28.6750114,77.2904545,OpenStreetMap
+OSM-hospital-node7138632166,hospital,Upchar Nursing Home,28.6975051,77.1772633,OpenStreetMap
+OSM-hospital-node7138632167,hospital,Talwar Medical Centre,28.5363921,77.2441716,OpenStreetMap
+OSM-hospital-node7138632176,hospital,Manav Medicare Centre,28.5706874,77.2199599,OpenStreetMap
+OSM-hospital-node7138632178,hospital,Kesar Hospital,28.7059502,77.1644781,OpenStreetMap
+OSM-hospital-node7138632180,hospital,st. stephen hospital,28.6939954,77.3171197,OpenStreetMap
+OSM-hospital-node7138632182,hospital,Garg Nursing Home,28.6790286,77.157259,OpenStreetMap
+OSM-hospital-node7138632183,hospital,Santom Hospital,28.7140205,77.1383483,OpenStreetMap
+OSM-hospital-node7138632184,hospital,"Manna Clinic & Maternity Home, Rani Bagh",28.6857157,77.1315855,OpenStreetMap
+OSM-hospital-node7138632185,hospital,Prashant Nursing Home,28.7148991,77.1326764,OpenStreetMap
+OSM-hospital-node7138632189,hospital,Sai Drishti Maternity Centre,28.7313713,77.1251957,OpenStreetMap
+OSM-hospital-node7138632194,hospital,IG ESI Hospital,28.6665856,77.3111297,OpenStreetMap
+OSM-hospital-node7138632196,hospital,Hakeem Abdul Hameed Centenary Hospital,28.5149753,77.2519382,OpenStreetMap
+OSM-hospital-node7138632199,hospital,Vallabh Hospital,28.5323573,77.2659687,OpenStreetMap
+OSM-hospital-node7138632200,hospital,Red Cross Hospital Society Mat. Welfare and Child Care Hospital,28.678117,77.3225828,OpenStreetMap
+OSM-hospital-node7138632202,hospital,Phoenix Hopsital,28.5500671,77.2440346,OpenStreetMap
+OSM-hospital-node7138632203,hospital,Rashmi Hospital,28.7025469,77.1473691,OpenStreetMap
+OSM-hospital-node7138632208,hospital,Bhagwan Mahavir Super Speciality Hospital,28.7057477,77.1294721,OpenStreetMap
+OSM-hospital-node7138632210,hospital,Jhamb Maternity and Medical Centre,28.7090339,77.1540084,OpenStreetMap
+OSM-hospital-node7138632216,hospital,Capital Eye Centre,28.6874142,77.1928254,OpenStreetMap
+OSM-hospital-node7138632217,hospital,Bhagwati Hospital,28.7191521,77.1295373,OpenStreetMap
+OSM-hospital-node7138632224,hospital,Tondan hospital,28.6664871,77.3207024,OpenStreetMap
+OSM-hospital-node7138632226,hospital,Primary Urban Health Centre Cum Maternity Home & Poly Clinic,28.513195,77.2652745,OpenStreetMap
+OSM-hospital-node7138632228,hospital,North Delhi Nursing Home,28.696547,77.179557,OpenStreetMap
+OSM-hospital-node7138632230,hospital,shanti nursing home LLP,28.6779567,77.2825741,OpenStreetMap
+OSM-hospital-node7138632232,hospital,Banarsidas Chandiwala Insitute of Medical Sciences,28.5441942,77.2676793,OpenStreetMap
+OSM-hospital-node7138632234,hospital,Family Hospital,28.7013032,77.0983471,OpenStreetMap
+OSM-hospital-node7138632237,hospital,Kumar Medical & Maternity Centre,28.7041641,77.160742,OpenStreetMap
+OSM-hospital-node7138632238,hospital,Parivar Sewa Sansthan,28.5672773,77.2473565,OpenStreetMap
+OSM-hospital-node7138632241,hospital,MCW Sewa Nagar,28.577053,77.226043,OpenStreetMap
+OSM-hospital-node7138632244,hospital,Brahm Shakti Hospital,28.712357,77.081262,OpenStreetMap
+OSM-hospital-node7138632254,hospital,Sona Maternity and Nursing Home,28.6656992,77.2906128,OpenStreetMap
+OSM-hospital-node7138632256,hospital,DGD Vivek Vihar,28.6696193,77.3190619,OpenStreetMap
+OSM-hospital-node7138632257,hospital,D.R. Nursing Home,28.6963486,77.1730105,OpenStreetMap
+OSM-hospital-node7138632258,hospital,Netrayatan Hospital,28.5299782,77.2451946,OpenStreetMap
+OSM-hospital-node7138632261,hospital,MCW Giri Nagar,28.540349,77.262854,OpenStreetMap
+OSM-hospital-node7138632263,hospital,Kanta Sethi Hospital,28.7012483,77.0988184,OpenStreetMap
+OSM-hospital-node7138632264,hospital,Delhi Common Wealth Women Association,28.5556776,77.2369473,OpenStreetMap
+OSM-hospital-node7138632265,hospital,Kalyan Nursing Home,28.6814958,77.3283939,OpenStreetMap
+OSM-hospital-node7138632267,hospital,best care hospital,28.68452,77.3278636,OpenStreetMap
+OSM-hospital-node7138632272,hospital,Maheshwari Hospital,28.7122011,77.1419875,OpenStreetMap
+OSM-hospital-node7498553877,hospital,NDMS Park,28.4851071,77.1938033,OpenStreetMap
+OSM-hospital-node7543715659,hospital,PGH Hospitals,28.636193,77.048981,OpenStreetMap
+OSM-hospital-node7543715660,hospital,Sanjivani Hospital,28.674249,77.0502678,OpenStreetMap
+OSM-hospital-node7543715661,hospital,Saraswati Hospital and Laproscopic Centre,28.626424,77.009835,OpenStreetMap
+OSM-hospital-node7543715662,hospital,Kalra Hospital,28.6551825,77.1387304,OpenStreetMap
+OSM-hospital-node7543715663,hospital,MKW Hospital,28.6392919,77.119633,OpenStreetMap
+OSM-hospital-node7543715664,hospital,UK Nursing Home,28.634107,77.076458,OpenStreetMap
+OSM-hospital-node7543715665,hospital,Goyal Hospital,28.6616551,77.0853346,OpenStreetMap
+OSM-hospital-node7543715668,hospital,Aakash Healthcare Super Speciality Hospital,28.6054061,77.0535572,OpenStreetMap
+OSM-hospital-node7543715669,hospital,Care n Cure 24,28.653375,77.0726925,OpenStreetMap
+OSM-hospital-node7543715671,hospital,Sunand Hospital & IVF Centre,28.618746,77.0480879,OpenStreetMap
+OSM-hospital-node7543715672,hospital,Medstar Hospital,28.6590574,77.0907424,OpenStreetMap
+OSM-hospital-node7543715674,hospital,Karuna Sindhu Charitable Hospital,28.6557378,77.0163489,OpenStreetMap
+OSM-hospital-node7543715675,hospital,Government Ayurvedic Hospital,28.6635722,77.1458797,OpenStreetMap
+OSM-hospital-node7543715676,hospital,Kiran Das Charitable Hospital,28.6524161,77.0617704,OpenStreetMap
+OSM-hospital-node7543715679,hospital,Apollo Cradle Maternity & Children's Hospital,28.6617972,77.1503029,OpenStreetMap
+OSM-hospital-node7543715680,hospital,Satyabhama Hospital,28.6769478,77.0634761,OpenStreetMap
+OSM-hospital-node7543715681,hospital,Dashmesh Hospital,28.6304061,77.0988531,OpenStreetMap
+OSM-hospital-node7543715682,hospital,Sumiti Vishal Charitable Hospital,28.6137065,77.044482,OpenStreetMap
+OSM-hospital-node7543715687,hospital,Gandhi Hospital,28.6200029,77.0535384,OpenStreetMap
+OSM-hospital-node7543715688,hospital,Khetarpal Hospital,28.652562,77.130018,OpenStreetMap
+OSM-hospital-node7543715689,hospital,Hardik Hospital,28.6367362,77.0532022,OpenStreetMap
+OSM-hospital-node7543715690,hospital,Mata Chandana Devi Hospital,28.635321,77.0539739,OpenStreetMap
+OSM-hospital-node7543715692,hospital,R. Nayyar Hospital,28.6203861,77.0431588,OpenStreetMap
+OSM-hospital-node7543715693,hospital,Bagga Nursing Home,28.660249,77.090997,OpenStreetMap
+OSM-hospital-node7543715694,hospital,Rao Raghubir Hospital,28.6750507,77.0610089,OpenStreetMap
+OSM-hospital-node7543715695,hospital,Surya Laxmi Hospital,28.6322953,77.0499201,OpenStreetMap
+OSM-hospital-node7543715696,hospital,Kanojia Hospital,28.6262562,77.012034,OpenStreetMap
+OSM-hospital-node7543715698,hospital,Rathi Hospital,28.6514885,77.0315432,OpenStreetMap
+OSM-hospital-node7543715700,hospital,Sodhi Nursing Home and ENT Hospital,28.6702118,77.087877,OpenStreetMap
+OSM-hospital-node7543715702,hospital,Nijhara Hospital,28.646316,77.165748,OpenStreetMap
+OSM-hospital-node7543715703,hospital,Mehra Hospital,28.6711074,77.1276492,OpenStreetMap
+OSM-hospital-node7543715706,hospital,Sonia Hospital,28.682627,77.0524348,OpenStreetMap
+OSM-hospital-node7543715708,hospital,JankiDas Kapur Memorial Hospital,28.649171,77.151169,OpenStreetMap
+OSM-hospital-node7543715711,hospital,Sehgal Neo Hospital,28.658057,77.09143,OpenStreetMap
+OSM-hospital-node7543715712,hospital,Mahindru Hospital,28.6206121,77.0495632,OpenStreetMap
+OSM-hospital-node7543715713,hospital,Arya Hospital,28.6172035,77.0794442,OpenStreetMap
+OSM-hospital-node7543715715,hospital,RLKC Hospital,28.6510947,77.1546934,OpenStreetMap
+OSM-hospital-node7543715716,hospital,SR Krishna Hospital,28.61641,77.047023,OpenStreetMap
+OSM-hospital-node7543715717,hospital,Bhatia Global Hospital,28.6655435,77.08244,OpenStreetMap
+OSM-hospital-node7543715721,hospital,Satya Multi Speciality Hospital,28.6268253,77.039392,OpenStreetMap
+OSM-hospital-node7543715724,hospital,Asha Hospital,28.6365818,77.0516082,OpenStreetMap
+OSM-hospital-node7543715725,hospital,Jeevan Jyoti Hospital,28.6190592,77.0466915,OpenStreetMap
+OSM-hospital-node7543715726,hospital,Bala Ji Hospital,28.6334854,77.0558285,OpenStreetMap
+OSM-hospital-node7543715727,hospital,Shri Mahant Gurmukh Singhji Charitable Hospital,28.6739475,77.1352525,OpenStreetMap
+OSM-hospital-node7543715728,hospital,R.R.Hospital,28.6278418,77.0126848,OpenStreetMap
+OSM-hospital-node7543715729,hospital,Sanjeevani Maternity & Children Hospital,28.6222392,77.0390502,OpenStreetMap
+OSM-hospital-node7543715730,hospital,Konarc Hospital,28.6773715,77.0638665,OpenStreetMap
+OSM-hospital-node7543715731,hospital,Santosh Hospital,28.6789124,77.0502929,OpenStreetMap
+OSM-hospital-node7543715732,hospital,Care New born & Child Hospital,28.6674155,77.1155597,OpenStreetMap
+OSM-hospital-node7543715733,hospital,Tarak Hospital India Private Limited,28.619298,77.030036,OpenStreetMap
+OSM-hospital-node7543715734,hospital,Jainar Hospital,28.660601,77.0907507,OpenStreetMap
+OSM-hospital-node7543715735,hospital,Khushi Hospital,28.607392,77.0491427,OpenStreetMap
+OSM-hospital-node7543715736,hospital,Amit Nursing Home,28.6340005,77.1095894,OpenStreetMap
+OSM-hospital-node7543715737,hospital,Nanak Darbar Charitable Hospital,28.6520769,77.0615293,OpenStreetMap
+OSM-hospital-node7543715738,hospital,Mata Chanan Devi Hospital,28.618749,77.078224,OpenStreetMap
+OSM-hospital-node7543715739,hospital,Lotus Hospital,28.626739,77.110763,OpenStreetMap
+OSM-hospital-node7543715742,hospital,Aashirwad Nursing Home,28.6379887,77.0520031,OpenStreetMap
+OSM-hospital-node7543715743,hospital,Sumitra Hospital,28.6734516,77.1240716,OpenStreetMap
+OSM-hospital-node7543715744,hospital,Asi Hospital,28.6561778,77.1334074,OpenStreetMap
+OSM-hospital-node7543715745,hospital,Matrchaya Child Care,28.665228,77.08128,OpenStreetMap
+OSM-hospital-node7543715747,hospital,Sanchet Hospital,28.6700151,77.0885037,OpenStreetMap
+OSM-hospital-node7543715748,hospital,Mata Roop Rani Maggo Hospital,28.6211011,77.0502551,OpenStreetMap
+OSM-hospital-node7543715750,hospital,Sai Nursing Home,28.621501,77.081707,OpenStreetMap
+OSM-hospital-node7543715751,hospital,Governmentt Eye Hospital,28.6697864,77.0646877,OpenStreetMap
+OSM-hospital-node7543715752,hospital,"Goyal Hospital, Nilothi",28.6527464,77.0707603,OpenStreetMap
+OSM-hospital-node7543715753,hospital,Gaudham Cancer Ayurvedic Treatment & Research Center,28.67286,77.130852,OpenStreetMap
+OSM-hospital-node7543715755,hospital,SRG Hospital,28.6496187,77.0296634,OpenStreetMap
+OSM-hospital-node7543715756,hospital,B.M. Gupta Hospital Pvt. Ltd.,28.6195378,77.0613682,OpenStreetMap
+OSM-hospital-node7543715758,hospital,Kamlesh Nursing Home,28.6699638,77.0886996,OpenStreetMap
+OSM-hospital-node7543715759,hospital,Shubh Nursing Home,28.635346,77.0566637,OpenStreetMap
+OSM-hospital-node7543715760,hospital,Sushruta Maternity And Surgical Centre,28.6587906,77.0903999,OpenStreetMap
+OSM-hospital-node7543715761,hospital,Dwarika Medicare & Maternity Centre,28.6148521,77.0490279,OpenStreetMap
+OSM-hospital-node7543715763,hospital,Jasrotia Hospital,28.6237693,77.1157209,OpenStreetMap
+OSM-hospital-node7543715764,hospital,Sanjivani Gynec & Children Hospital,28.6242925,77.0390494,OpenStreetMap
+OSM-hospital-node7543715767,hospital,Genesis Hospital,28.620674,77.08125,OpenStreetMap
+OSM-hospital-node7543715768,hospital,Ardent Ganpati Hospital,28.6819483,77.0387679,OpenStreetMap
+OSM-hospital-node7543715773,hospital,Dhruv Hospital,28.6890276,77.0857544,OpenStreetMap
+OSM-hospital-node7543715774,hospital,Dr Suresh Garg - Eye & Laser Hospital,28.671097,77.110835,OpenStreetMap
+OSM-hospital-node7543715775,hospital,Mansaram Hospital,28.6723615,77.0588003,OpenStreetMap
+OSM-hospital-node7544955434,hospital,Gendox Hospital,28.519682,77.1733997,OpenStreetMap
+OSM-hospital-node7544955436,hospital,Vashishta Clinics & Hospital,28.5352441,77.2079327,OpenStreetMap
+OSM-hospital-node7544955437,hospital,Sabharwal Hospital,28.6443841,77.2385497,OpenStreetMap
+OSM-hospital-node7544955438,hospital,Sunrise Healthcare Centre,28.5452411,77.3001922,OpenStreetMap
+OSM-hospital-node7544955441,hospital,Dehli Hospital,28.6418873,77.2450734,OpenStreetMap
+OSM-hospital-node7544955443,hospital,Apollo Spectra Hospitals,28.6583838,77.1936638,OpenStreetMap
+OSM-hospital-node7544955444,hospital,Luv Kush Hospital,28.724975,77.2687617,OpenStreetMap
+OSM-hospital-node7544955447,hospital,K.R. Hospital,28.5074677,77.1848394,OpenStreetMap
+OSM-hospital-node7544955449,hospital,Neptune Hospital,28.5324257,77.2026545,OpenStreetMap
+OSM-hospital-node7544955451,hospital,Lal Hospital,28.7025443,77.2832977,OpenStreetMap
+OSM-hospital-node7544955454,hospital,Alshifa Multispeciality Hospital,28.5570997,77.2929324,OpenStreetMap
+OSM-hospital-node7544955455,hospital,Kalindi Hospital,28.5408332,77.2958778,OpenStreetMap
+OSM-hospital-node7544955456,hospital,Vasist Hospital,28.701646,77.280317,OpenStreetMap
+OSM-hospital-node7544955457,hospital,Orthostar Hospital,28.5083921,77.2314148,OpenStreetMap
+OSM-hospital-node7544955461,hospital,Behl Hospital,28.6243272,77.1367669,OpenStreetMap
+OSM-hospital-node7544955462,hospital,Yogmaya Multispeciality Hospital,28.4943274,77.1833094,OpenStreetMap
+OSM-hospital-node7544955464,hospital,Dr Chaudhry's Moral Hospital,28.7023722,77.2724415,OpenStreetMap
+OSM-hospital-node7544955465,hospital,RK Hospital,28.5034403,77.2480077,OpenStreetMap
+OSM-hospital-node7544955466,hospital,Lions Kidney Hospitals,28.571321,77.274224,OpenStreetMap
+OSM-hospital-node7544955467,hospital,Taravati Hospital,28.628851,77.300537,OpenStreetMap
+OSM-hospital-node7544955468,hospital,Panchsheel Hospital,28.7017,77.279607,OpenStreetMap
+OSM-hospital-node7544955469,hospital,Jai Maa Tara Hospital,28.6738845,77.1800003,OpenStreetMap
+OSM-hospital-node7544955470,hospital,Viola Hospital,28.5588756,77.2942198,OpenStreetMap
+OSM-hospital-node7544955471,hospital,Safdarjung Hospital,28.5773794,77.1774582,OpenStreetMap
+OSM-hospital-node7544955472,hospital,BSF Hospital,28.5109301,77.2407796,OpenStreetMap
+OSM-hospital-node7544955474,hospital,Bal Kishan Memorial Hospital,28.5118287,77.2346317,OpenStreetMap
+OSM-hospital-node7544955475,hospital,Neha Hospital,28.7196717,77.2658014,OpenStreetMap
+OSM-hospital-node7544955476,hospital,L.D. Hospital,28.5004025,77.3232801,OpenStreetMap
+OSM-hospital-node7544955478,hospital,Triveni Hospital,28.7207367,77.2666955,OpenStreetMap
+OSM-hospital-node7544955480,hospital,Kunj Eye Hospital,28.500025,77.237142,OpenStreetMap
+OSM-hospital-node7544955481,hospital,Virmani Hospital,28.619588,77.3012574,OpenStreetMap
+OSM-hospital-node7544955482,hospital,Faraz Hospital,28.5464875,77.3005748,OpenStreetMap
+OSM-hospital-node7544955483,hospital,Aashlok Hospital,28.566466,77.198976,OpenStreetMap
+OSM-hospital-node7544955485,hospital,Vinod Karhana Hospital,28.712504,77.2626857,OpenStreetMap
+OSM-hospital-node7544955487,hospital,Curewell Hospital,28.6651197,77.1952107,OpenStreetMap
+OSM-hospital-node7544955488,hospital,National Hospital,28.507902,77.2494122,OpenStreetMap
+OSM-hospital-node7544955490,hospital,Sawan Neelu Angel's Multispeciality Hospital,28.522116,77.215201,OpenStreetMap
+OSM-hospital-node7544955492,hospital,Muskan Hospital,28.6919851,77.2548371,OpenStreetMap
+OSM-hospital-node7544955493,hospital,Arpan Hospital,28.5104176,77.2374101,OpenStreetMap
+OSM-hospital-node7544955494,hospital,Asian Samra Multi Speciality Hospital,28.701808,77.278726,OpenStreetMap
+OSM-hospital-node7544955495,hospital,Iqbal Faizy Hospital,28.5561387,77.2893706,OpenStreetMap
+OSM-hospital-node7544955496,hospital,Vikas Hospital,28.5193612,77.1743007,OpenStreetMap
+OSM-hospital-node7544955498,hospital,Base Hospital,28.5095632,77.2486514,OpenStreetMap
+OSM-hospital-node7544955499,hospital,Batla Hospital,28.56701,77.2843026,OpenStreetMap
+OSM-hospital-node7544955500,hospital,AIIMS Urban Health Centre,28.5221871,77.242704,OpenStreetMap
+OSM-hospital-node7544955501,hospital,Silver Line Nursing Home,28.6228036,77.2959726,OpenStreetMap
+OSM-hospital-node7544955502,hospital,Cribs Hospital,28.543241,77.300456,OpenStreetMap
+OSM-hospital-node7544955504,hospital,Dr. Sunder Lal Memorial Hospital,28.5063405,77.231747,OpenStreetMap
+OSM-hospital-node7544955506,hospital,Kavita Poly Clinic & Hospital,28.7261791,77.2704213,OpenStreetMap
+OSM-hospital-node7544955507,hospital,Sanjeevan Hospital,28.6412816,77.2429413,OpenStreetMap
+OSM-hospital-node7544955510,hospital,Jeewan Hospital,28.643625,77.188255,OpenStreetMap
+OSM-hospital-node7544955511,hospital,Bhagat Hospital,28.6085331,77.1060923,OpenStreetMap
+OSM-hospital-node7544955512,hospital,Mavi Hospital,28.7134013,77.263533,OpenStreetMap
+OSM-hospital-node7544955513,hospital,Sri Guru Nanak Charitable Hospital,28.629893,77.146723,OpenStreetMap
+OSM-hospital-node7544955514,hospital,Guru Harkrishan Hospital,28.581479,77.261959,OpenStreetMap
+OSM-hospital-node7544955515,hospital,Aarogya Hospital,28.6413801,77.2863392,OpenStreetMap
+OSM-hospital-node7544955516,hospital,Bansal Hospital,28.563833,77.271553,OpenStreetMap
+OSM-hospital-node7544955517,hospital,Apex Citi Hospital,28.6265513,77.3019477,OpenStreetMap
+OSM-hospital-node7544955518,hospital,Adarsh Hospital,28.535139,77.2223229,OpenStreetMap
+OSM-hospital-node7544955519,hospital,ECHS Polyclinic Hospital,28.5095465,77.2545063,OpenStreetMap
+OSM-hospital-node7544955520,hospital,Dhan Devi Charitable Hospital,28.5253365,77.2363897,OpenStreetMap
+OSM-hospital-node7544955521,hospital,White House Hospital,28.7018331,77.2784256,OpenStreetMap
+OSM-hospital-node7544955522,hospital,Delhi ENT Multispeciality Hospital,28.539926,77.292145,OpenStreetMap
+OSM-hospital-node7544955523,hospital,Khadija National Hospital,28.6437984,77.2381596,OpenStreetMap
+OSM-hospital-node7544955524,hospital,Apex Hospital,28.5001805,77.1843915,OpenStreetMap
+OSM-hospital-node7544955525,hospital,Balak Ram Hospital,28.5114808,77.202496,OpenStreetMap
+OSM-hospital-node7544955526,hospital,Nature Care Hospital,28.7618377,77.1871469,OpenStreetMap
+OSM-hospital-node7545203137,hospital,Raj Poly Clinic Hospital,28.6989183,77.0530355,OpenStreetMap
+OSM-hospital-node7545203138,hospital,Jain Muni Roshan Lal Charitable Hospital,28.6751133,77.162161,OpenStreetMap
+OSM-hospital-node7545203139,hospital,Chouhan Hospital,28.8260731,77.1760006,OpenStreetMap
+OSM-hospital-node7545203140,hospital,Sinha Hospital,28.6124178,76.9931022,OpenStreetMap
+OSM-hospital-node7545203141,hospital,Nirmal Hospital,28.820678,77.173096,OpenStreetMap
+OSM-hospital-node7545203142,hospital,Rohan Hospital,28.629752,77.002263,OpenStreetMap
+OSM-hospital-node7545203143,hospital,Dr. Meena Indra Hospital,28.7984412,77.0356652,OpenStreetMap
+OSM-hospital-node7545203145,hospital,Indus Valley Hospitals,28.6136472,76.9909557,OpenStreetMap
+OSM-hospital-node7545203149,hospital,Naman Hospital,28.85958,77.101773,OpenStreetMap
+OSM-hospital-node7545203150,hospital,Pearl Hospital,28.5959686,76.9916517,OpenStreetMap
+OSM-hospital-node7545203151,hospital,Kesar Hospital,28.695522,77.0591,OpenStreetMap
+OSM-hospital-node7545203152,hospital,Shree Hospital,28.5982541,77.041201,OpenStreetMap
+OSM-hospital-node7545203154,hospital,Devansh Hospital,28.7501926,77.0825296,OpenStreetMap
+OSM-hospital-node7545203156,hospital,Hitaishi Hospital,28.7057013,77.1225618,OpenStreetMap
+OSM-hospital-node7545203157,hospital,Dispensary Child Welfare Centre,28.6887375,77.1330548,OpenStreetMap
+OSM-hospital-node7545203158,hospital,Vishwakarma Hospital,28.6110344,76.9735825,OpenStreetMap
+OSM-hospital-node7545203159,hospital,Airmid Hospital,28.7449013,77.144869,OpenStreetMap
+OSM-hospital-node7545203160,hospital,Gahlot Hospital,28.704823,77.043677,OpenStreetMap
+OSM-hospital-node7545203161,hospital,Sanjeevani Hospital,28.851102,77.085381,OpenStreetMap
+OSM-hospital-node7545203162,hospital,ESI TB Hospital,28.735014,77.1401182,OpenStreetMap
+OSM-hospital-node7545203163,hospital,Navjeevan Hospital,28.6948742,77.1088735,OpenStreetMap
+OSM-hospital-node7545203164,hospital,Bm Hospital,28.6184538,77.0658712,OpenStreetMap
+OSM-hospital-node7545203166,hospital,Delhi Global Hospital,28.7449215,77.1431698,OpenStreetMap
+OSM-hospital-node7545203167,hospital,Choudhary Hospital,28.6900075,77.1481284,OpenStreetMap
+OSM-hospital-node7545203168,hospital,Narayani Hospital,28.6122422,76.9798637,OpenStreetMap
+OSM-hospital-node7545203169,hospital,Sunil Memorial Nursing Home,28.5873313,77.0846422,OpenStreetMap
+OSM-hospital-node7545203170,hospital,Sudarshan Hospital,28.845479,77.089664,OpenStreetMap
+OSM-hospital-node7545203171,hospital,Saransh Hospital,28.6887151,77.1324657,OpenStreetMap
+OSM-hospital-node7545203172,hospital,Jeevandan Hospital,28.6952239,77.0549322,OpenStreetMap
+OSM-hospital-node7545203173,hospital,Manipal Hospitals,28.5929199,77.0637613,OpenStreetMap
+OSM-hospital-node7545203174,hospital,Sant Soham Hospital,28.7974008,77.033424,OpenStreetMap
+OSM-hospital-node7545203175,hospital,Clifton Springs Hospital,28.6005702,76.9885337,OpenStreetMap
+OSM-hospital-node7545203176,hospital,Surya Kiran Hospital,28.6138396,76.9923106,OpenStreetMap
+OSM-hospital-node7545203177,hospital,Jeevan Daan Hospital,28.698019,77.054191,OpenStreetMap
+OSM-hospital-node7545203178,hospital,Ardent Hospital,28.5869919,77.0859526,OpenStreetMap
+OSM-hospital-node7545203183,hospital,Dr. Rakesh Multispeciality Hospital,28.8402532,77.0822963,OpenStreetMap
+OSM-hospital-node7545203185,hospital,New Heera Hospital,28.6130081,76.9887306,OpenStreetMap
+OSM-hospital-node7545203186,hospital,Shanti Mohan Hospital,28.852043,77.082868,OpenStreetMap
+OSM-hospital-node7545203188,hospital,Marg Hospital,28.6997775,77.0513459,OpenStreetMap
+OSM-hospital-node7545203190,hospital,Dwarka Heart Centre,28.5995579,77.0436777,OpenStreetMap
+OSM-hospital-node7545203192,hospital,Kalpavriksh Super Speciality Center,28.5978809,77.0351429,OpenStreetMap
+OSM-hospital-node7545203193,hospital,Maujiram Lions Eye Hospital,28.837695,77.1797456,OpenStreetMap
+OSM-hospital-node7545203195,hospital,Skylife Multispeciality Hospital,28.7497815,77.1430972,OpenStreetMap
+OSM-hospital-node7545203196,hospital,Naturopathy Hospital,28.7272273,77.1431096,OpenStreetMap
+OSM-hospital-node7545203198,hospital,Vikas Hospital Private Limited,28.610754,76.980957,OpenStreetMap
+OSM-hospital-node7545203199,hospital,City Health Hospital,28.6105806,76.9735567,OpenStreetMap
+OSM-hospital-node7545203201,hospital,Shri Sanjivani Hospital,28.6080273,76.9857721,OpenStreetMap
+OSM-hospital-node7545203202,hospital,Tyagi Hospital,28.6912301,77.0902773,OpenStreetMap
+OSM-hospital-node7545203203,hospital,Ortho Care Hospital,28.613246,76.991315,OpenStreetMap
+OSM-hospital-node7545203204,hospital,Avantika Multispeciality Hospital,28.6979066,77.1085167,OpenStreetMap
+OSM-hospital-node7545203206,hospital,Aastha Hospital,28.7327628,77.1416494,OpenStreetMap
+OSM-hospital-node7545203207,hospital,Shri Multan Sewa Samiti Eye Care Hospital,28.6942651,77.1302581,OpenStreetMap
+OSM-hospital-node7545203208,hospital,Ayushman Hospital,28.5881804,77.0596665,OpenStreetMap
+OSM-hospital-node7545203209,hospital,Shree Balaji Hospital,28.7985051,77.0352927,OpenStreetMap
+OSM-hospital-node7545203212,hospital,Ishan Hospital,28.7336313,77.1397543,OpenStreetMap
+OSM-hospital-node7545203213,hospital,City Hospital 42,28.7457338,77.1445171,OpenStreetMap
+OSM-hospital-node7545203215,hospital,Aryan Hospital,28.7999135,77.0364781,OpenStreetMap
+OSM-hospital-node7545203217,hospital,Vinayak Hospital,28.6985342,77.1870961,OpenStreetMap
+OSM-hospital-node7545203218,hospital,Bhagat Chandra Hospital,28.6051867,77.0984624,OpenStreetMap
+OSM-hospital-node7545203219,hospital,Aggarwal Nursing Home,28.6766024,77.1804445,OpenStreetMap
+OSM-hospital-node7545203220,hospital,Shradha Multi Speciality Hospital,28.856633,77.088436,OpenStreetMap
+OSM-hospital-node7545203221,hospital,Rosewood Hospital,28.610136,76.992631,OpenStreetMap
+OSM-hospital-node7545203222,hospital,Jackson Hospital & Research Centre,28.7375325,77.121294,OpenStreetMap
+OSM-hospital-node7545203223,hospital,Orchid Hospital Maternity and Heart Centre,28.614656,77.0874447,OpenStreetMap
+OSM-hospital-node7545203225,hospital,Ekta Hospital,28.74831,77.1405079,OpenStreetMap
+OSM-hospital-node7545203226,hospital,O.P. Memorial Hospital,28.6992105,77.0965459,OpenStreetMap
+OSM-hospital-node7545203228,hospital,Foji Hospital,28.6133491,76.9760625,OpenStreetMap
+OSM-hospital-node7545203229,hospital,Arogya Care,28.6958743,77.0588261,OpenStreetMap
+OSM-hospital-node7545203231,hospital,Apaar Nursing Home,28.614442,77.071139,OpenStreetMap
+OSM-hospital-node7545203232,hospital,Dwarka Hospital,28.6166831,77.0316366,OpenStreetMap
+OSM-hospital-node7545203233,hospital,Savitri Hospital,28.7353344,77.0128194,OpenStreetMap
+OSM-hospital-node7545203234,hospital,Bawasher Hospital,28.6742139,77.1761804,OpenStreetMap
+OSM-hospital-node7545203235,hospital,Budhho Devi Hospital,28.843007,77.0913617,OpenStreetMap
+OSM-hospital-node7545203237,hospital,Kalyani Hospital,28.6132186,76.9876459,OpenStreetMap
+OSM-hospital-node7545203238,hospital,Dhanwati Hospital,28.6123667,76.9686781,OpenStreetMap
+OSM-hospital-node7545203239,hospital,Janki Hospital,28.6058663,76.987173,OpenStreetMap
+OSM-hospital-node7545203241,hospital,Angel Agastya Multi Speciality Hospital,28.5870577,77.0857082,OpenStreetMap
+OSM-hospital-node7545203242,hospital,Jay Hospital,28.6085349,76.9861235,OpenStreetMap
+OSM-hospital-node7545203244,hospital,Deepan Hospital,28.5300327,77.0848898,OpenStreetMap
+OSM-hospital-node7545203246,hospital,Sunrise Hospital,28.730694,77.133406,OpenStreetMap
+OSM-hospital-node7545203247,hospital,Sushila Hospital,28.8596954,77.08365,OpenStreetMap
+OSM-hospital-node7545203248,hospital,Shiv Jivodaya Janta Hospital,28.844519,77.087491,OpenStreetMap
+OSM-hospital-node7545203250,hospital,Dwarka New Born and Child Hospital,28.6194069,77.0291453,OpenStreetMap
+OSM-hospital-node7545203252,hospital,Lifeline Hospital,28.5941071,77.0426925,OpenStreetMap
+OSM-hospital-node7545203254,hospital,Chander Leela Hospital,28.6186477,77.0623437,OpenStreetMap
+OSM-hospital-node7545203255,hospital,K R Gangwal Hospital,28.8576922,77.1070231,OpenStreetMap
+OSM-hospital-node7545203257,hospital,Nirmala Hospital,28.6312194,77.0015182,OpenStreetMap
+OSM-hospital-node7545203258,hospital,Kukreja Hospital,28.696354,77.053765,OpenStreetMap
+OSM-hospital-node7545203260,hospital,New Rohini Hospital,28.6995752,77.0963422,OpenStreetMap
+OSM-hospital-node7545203262,hospital,Samarpan Multispeciality Hospital,28.8427173,77.0884491,OpenStreetMap
+OSM-hospital-node7545203263,hospital,Sanjevani Hospital,28.6052388,76.9874092,OpenStreetMap
+OSM-hospital-node7545203265,hospital,Sanjeevan Surgical Centre,28.6992877,77.0962764,OpenStreetMap
+OSM-hospital-node7545203266,hospital,Janta Hospital,28.8416834,77.077561,OpenStreetMap
+OSM-hospital-node7545203269,hospital,Nirvana Hospital,28.731172,77.1332663,OpenStreetMap
+OSM-hospital-node762031713,hospital,Saint soham hospital private,28.7983668,77.0352715,OpenStreetMap
+OSM-hospital-node762031718,hospital,Dr. Indra Hospital,28.7980095,77.0354003,OpenStreetMap
+OSM-hospital-node762031725,hospital,Dr. Rajeev Hospital,28.8006984,77.0353788,OpenStreetMap
+OSM-hospital-node762031788,hospital,Bawana Dispensary,28.8012625,77.0374388,OpenStreetMap
+OSM-hospital-node8151246201,hospital,Government Dispensary,28.6705615,77.1511902,OpenStreetMap
+OSM-hospital-node8151246223,hospital,DGD Prem Nagar,28.66261,77.1624729,OpenStreetMap
+OSM-hospital-node8151246224,hospital,Kelvin Diagnostics,28.6625223,77.1417334,OpenStreetMap
+OSM-hospital-node8151246225,hospital,Gyanchandra Joshi Ayurvedic Hospital,28.662511,77.144284,OpenStreetMap
+OSM-hospital-node8151246231,hospital,DR CHOPRAS SPINE JOINT SOLUTIONS INDIA - joint replacement doctor in west Delhi,28.6581639,77.1421631,OpenStreetMap
+OSM-hospital-node8151246315,hospital,Guru Ram Dass Charitable Hospital,28.6376807,77.1125936,OpenStreetMap
+OSM-hospital-node8151246349,hospital,General Williams Hospital,28.6267808,77.2182706,OpenStreetMap
+OSM-hospital-node8478072795,hospital,Unnamed hospital,28.5391557,77.282953,OpenStreetMap
+OSM-hospital-node8916577191,hospital,Sanjay Gandi Hospital,28.6337619,77.1700493,OpenStreetMap
+OSM-hospital-node8987572728,hospital,Aggarwal Dharmarth Hospital,28.6812368,77.1976619,OpenStreetMap
+OSM-hospital-node9196101613,hospital,"Delhi City, Medical",28.6559519,77.2811441,OpenStreetMap
+OSM-hospital-node928491343,hospital,Delhi Heart and Lung Institute Super Speciality Hospital,28.6416777,77.2052683,OpenStreetMap
+OSM-hospital-node9295424879,hospital,Indraprastha Apollo Hospital,28.5408159,77.2835195,OpenStreetMap
+OSM-hospital-node939235096,hospital,Indraprastha Apollo Hospital,28.5408389,77.2834999,OpenStreetMap
+OSM-hospital-node9485904214,hospital,SCI IVF Hospital,28.5495245,77.2337844,OpenStreetMap
+OSM-hospital-node9565140147,hospital,HAH century hospital,28.5128503,77.2513477,OpenStreetMap
+OSM-hospital-node9870316187,hospital,Chaudhary Braham Prakash Ayurvedic Charak Sansthan,28.5721366,76.9336152,OpenStreetMap
+OSM-hospital-node9872198149,hospital,Unnamed hospital,28.6134172,76.9951114,OpenStreetMap
+OSM-hospital-node992920693,hospital,Ayushman Hospital,28.5965201,77.0493833,OpenStreetMap
+OSM-hospital-node995630812,hospital,Govt Dispensory,28.5866431,77.0573761,OpenStreetMap
+OSM-hospital-relation11215042,hospital,B K Memorial Hospital,28.6712403,77.11257609999998,OpenStreetMap
+OSM-hospital-relation16032221,hospital,Maharaja Agrasen Hospital,28.718300628571427,77.0652898857143,OpenStreetMap
+OSM-hospital-way1097656462,hospital,HOD Green Park - House Of Diagnostics,28.560494440000003,77.20746292,OpenStreetMap
+OSM-hospital-way1111954280,hospital,Sanjeevni Hospital,28.544245159999996,77.29520520000001,OpenStreetMap
+OSM-hospital-way1128182482,hospital,SITE BOUNDARY,28.57682472,77.06727826,OpenStreetMap
+OSM-hospital-way1148195515,hospital,Munshi Shiv Charan Sadar Lions Hospital,28.728621719999996,77.16713018,OpenStreetMap
+OSM-hospital-way1149207620,hospital,Sant Nirankari Health City (SNHC),28.72371592142857,77.20220649285714,OpenStreetMap
+OSM-hospital-way1153422950,hospital,DGD Surajmal Vihar,28.65891466,77.30598482,OpenStreetMap
+OSM-hospital-way1153427002,hospital,Unnamed hospital,28.655840340000005,77.01608966,OpenStreetMap
+OSM-hospital-way1153427186,hospital,Nazar Kanwar Surana Hospital,28.675337485714287,77.19098812857143,OpenStreetMap
+OSM-hospital-way1154997958,hospital,Unnamed hospital,28.705996320000004,77.12912910000001,OpenStreetMap
+OSM-hospital-way1162639306,hospital,Burari Hospital,28.761464059999998,77.18985504,OpenStreetMap
+OSM-hospital-way1163845332,hospital,Palika Maternity Hospital,28.5838545,77.22175718571428,OpenStreetMap
+OSM-hospital-way1167759067,hospital,Unnamed hospital,28.741752840000004,77.16213306,OpenStreetMap
+OSM-hospital-way1193556052,hospital,Kailash Deepak Hospital,28.64511128,77.3012463,OpenStreetMap
+OSM-hospital-way1195536864,hospital,Metro Hospital and Cancer Institute,28.638440333333335,77.29494396666666,OpenStreetMap
+OSM-hospital-way1203630504,hospital,Sant Parmanand Hospital,28.663114880000002,77.23784754,OpenStreetMap
+OSM-hospital-way1228387143,hospital,Sant Soham Hospital,28.735602759999995,77.11294566000001,OpenStreetMap
+OSM-hospital-way1247152360,hospital,SCI International Hospital,28.54985825,77.23400043333334,OpenStreetMap
+OSM-hospital-way1266549560,hospital,Lajpat Nagar Colony Hospital,28.5689504,77.245058875,OpenStreetMap
+OSM-hospital-way1267054047,hospital,Shri Dada Dev Matri Avum Shishu Chikitsalaya,28.609903857142857,77.08229358571428,OpenStreetMap
+OSM-hospital-way1278167327,hospital,Central Government Health Scheme Wellness Centre,28.590883579999996,77.11990793999999,OpenStreetMap
+OSM-hospital-way1284841792,hospital,Birla Fertility & IVF,28.6676892,77.13192698,OpenStreetMap
+OSM-hospital-way1290597493,hospital,Minimal Access Smart Surgery Hospital,28.54677288,77.24959118,OpenStreetMap
+OSM-hospital-way1296268637,hospital,"New Outpatient Department
+Complex",28.6105537,77.12917100384615,OpenStreetMap
+OSM-hospital-way1297323011,hospital,Unnamed hospital,28.571644600000003,77.22837799999999,OpenStreetMap
+OSM-hospital-way1354255639,hospital,MCW Hauz Khas,28.5432315125,77.2031559125,OpenStreetMap
+OSM-hospital-way1363969237,hospital,Medeor Hospital,28.596389040000002,77.04543714,OpenStreetMap
+OSM-hospital-way1384923957,hospital,Indira Gandhi Hospital,28.5802049,77.06227411666667,OpenStreetMap
+OSM-hospital-way1389870753,hospital,Swami Dayanand Hospital,28.678886675,77.30360054583333,OpenStreetMap
+OSM-hospital-way1409790920,hospital,Viswanathan Chest Hospital,28.69066752,77.20975844666667,OpenStreetMap
+OSM-hospital-way1415192212,hospital,Sant Parmanand Hospital,28.677714527777773,77.22422638333332,OpenStreetMap
+OSM-hospital-way1417674631,hospital,Vacant Plot for Hospital C-Block,28.624837300000003,77.14259018,OpenStreetMap
+OSM-hospital-way1426199483,hospital,Unnamed hospital,28.60309234,77.32416148,OpenStreetMap
+OSM-hospital-way1429808117,hospital,ESIC Dispensary-cum-Diagnostic Center,28.60535392,77.29559958,OpenStreetMap
+OSM-hospital-way147110696,hospital,Shamsi Clinic,28.53032114,77.21403797999999,OpenStreetMap
+OSM-hospital-way1485122542,hospital,Dharmarth Hospital,28.7220236375,77.1756171625,OpenStreetMap
+OSM-hospital-way150520027,hospital,MAX Hospital,28.527739399999994,77.2115157,OpenStreetMap
+OSM-hospital-way154198334,hospital,Shree Balaji Action Medical Hospital,28.674094885714286,77.11065887142857,OpenStreetMap
+OSM-hospital-way158038115,hospital,Sir Ganga Ram Hospital,28.63855165,77.1898982,OpenStreetMap
+OSM-hospital-way168898336,hospital,Vimhans,28.56805731818182,77.25156956363638,OpenStreetMap
+OSM-hospital-way169844632,hospital,Rao Tula Ram Memorial Hospital,28.595572578571428,76.91351244285715,OpenStreetMap
+OSM-hospital-way171501215,hospital,Bhagwan Mahavir Hospital,28.688578249999996,77.11792461666668,OpenStreetMap
+OSM-hospital-way171508325,hospital,Jivodaya Hospital,28.69247212,77.17225032,OpenStreetMap
+OSM-hospital-way171527949,hospital,Sanjay Gandhi Memorial Hospital,28.6941933125,77.0799506625,OpenStreetMap
+OSM-hospital-way190333646,hospital,Indian Spinal Injuries Centre,28.532121519999997,77.14208513000003,OpenStreetMap
+OSM-hospital-way203071972,hospital,Chaudhary Brahm Prakash Charak Sansthan,28.57219410377358,76.9357975264151,OpenStreetMap
+OSM-hospital-way206564482,hospital,Doctor B.L. Kapoor Memorial Hospital,28.64361104285714,77.17949407142858,OpenStreetMap
+OSM-hospital-way209295081,hospital,Unnamed hospital,28.597122160000005,77.02339207,OpenStreetMap
+OSM-hospital-way211131853,hospital,Jyoti Memorial Charitable Hospital,28.61221937142857,76.98848681428571,OpenStreetMap
+OSM-hospital-way215266291,hospital,Unnamed hospital,28.57769614,77.04830317999999,OpenStreetMap
+OSM-hospital-way221340536,hospital,JANAKPURI SUPER SPECIALITY HOSPITAL,28.620528288888888,77.08990984444443,OpenStreetMap
+OSM-hospital-way221529467,hospital,Maharaja Agarsain Hospital (Charitable),28.691592500000002,77.1647364857143,OpenStreetMap
+OSM-hospital-way260463360,hospital,Dispensary,28.610947016666668,77.0743257,OpenStreetMap
+OSM-hospital-way260463370,hospital,ESI,28.611969520000002,77.07686502000001,OpenStreetMap
+OSM-hospital-way261701136,hospital,Jaipur Golden,28.697736300000003,77.10958086000001,OpenStreetMap
+OSM-hospital-way262439881,hospital,Primus Super Specialty Hospital,28.593037866666666,77.18115951666667,OpenStreetMap
+OSM-hospital-way264247764,hospital,Ramakrishna Mission T.B.Clinic and Medical Centre,28.645898345454544,77.19607778181819,OpenStreetMap
+OSM-hospital-way264998538,hospital,Deen Dayal Upadhyaya Hospital,28.628116985714286,77.11226881428573,OpenStreetMap
+OSM-hospital-way265203366,hospital,Westend Hospital,28.63856913809524,77.09603911904762,OpenStreetMap
+OSM-hospital-way265438782,hospital,Unnamed hospital,28.532581699999998,77.23866625999999,OpenStreetMap
+OSM-hospital-way265804042,hospital,Sardar Vallabh Bhai Patel Hospital,28.64701405,77.16906823333333,OpenStreetMap
+OSM-hospital-way265825061,hospital,Unnamed hospital,28.645980483333336,77.24226200000001,OpenStreetMap
+OSM-hospital-way265899485,hospital,Acharya Shree Bhikshu Hospital,28.66222328,77.14050046,OpenStreetMap
+OSM-hospital-way266888510,hospital,Tibetan Medical and Astro Institute,28.5878496,77.25151576,OpenStreetMap
+OSM-hospital-way276471539,hospital,Deep Chand Bandhu Government Hospital,28.681616399999996,77.17831542857142,OpenStreetMap
+OSM-hospital-way276694706,hospital,Unnamed hospital,28.614157325,77.2898886875,OpenStreetMap
+OSM-hospital-way278201043,hospital,Max Healthcare,28.727786233333333,77.15266271666665,OpenStreetMap
+OSM-hospital-way283919118,hospital,Dharamshila Hospital,28.60271675,77.3142502125,OpenStreetMap
+OSM-hospital-way284837724,hospital,Saket City Hospital,28.527474966666663,77.21391501666666,OpenStreetMap
+OSM-hospital-way286838807,hospital,Lal Bahadur Shastri Hospital,28.61868372,77.31354203999999,OpenStreetMap
+OSM-hospital-way286838808,hospital,Lal Bahadur Shastri Hospital,28.61783315,77.31086118333333,OpenStreetMap
+OSM-hospital-way289405078,hospital,Guru Nanak Eye Hospital,28.638346042857144,77.2322716,OpenStreetMap
+OSM-hospital-way290136035,hospital,Balak Ram Hospital,28.70540522,77.22521707,OpenStreetMap
+OSM-hospital-way290512003,hospital,Hindu Rao Hospital,28.67543607777778,77.21179671666668,OpenStreetMap
+OSM-hospital-way290563521,hospital,Maharishi Valmiki Disease Hospital,28.704423936363636,77.20265724545455,OpenStreetMap
+OSM-hospital-way290563522,hospital,Rajan Babu Tuberculosis Hospital,28.702494124000005,77.2010413,OpenStreetMap
+OSM-hospital-way290678079,hospital,Central Armed Police Forces Institute of Medical Sciences,28.474420446938776,77.21626535102041,OpenStreetMap
+OSM-hospital-way290698574,hospital,Unnamed hospital,28.588639999999998,77.03728570000001,OpenStreetMap
+OSM-hospital-way290698575,hospital,Unnamed hospital,28.588620925,77.0377732875,OpenStreetMap
+OSM-hospital-way292051898,hospital,Guru Gobind Singh Hospital,28.65357646,77.10698924,OpenStreetMap
+OSM-hospital-way294125091,hospital,Indiraj Hospital,28.852209854545457,77.08524412727272,OpenStreetMap
+OSM-hospital-way294522137,hospital,Mrs. Girdhar Lal Maternity Hospital,28.643498983333334,77.22439535,OpenStreetMap
+OSM-hospital-way300260591,hospital,Doctor Baba Saheb Ambedkar Hospital,28.7144693,77.11332488333333,OpenStreetMap
+OSM-hospital-way300260758,hospital,Rajiv Gandhi Cancer Institute and Research Center,28.7166404,77.11093546000001,OpenStreetMap
+OSM-hospital-way34404757,hospital,Dr. Ram Manohar Lohia Hospital,28.625162583333335,77.20093653333332,OpenStreetMap
+OSM-hospital-way345715171,hospital,Government Dispensary,28.609871380000005,77.33771270000001,OpenStreetMap
+OSM-hospital-way350511222,hospital,Unnamed hospital,28.534192840000003,77.15252154000001,OpenStreetMap
+OSM-hospital-way350752112,hospital,Eye Mantra Hospital,28.678705079999997,77.09850706,OpenStreetMap
+OSM-hospital-way350752331,hospital,Gupta Ultrasound & Heart Care Centre,28.671262179999996,77.11237100000001,OpenStreetMap
+OSM-hospital-way350752665,hospital,Mantra Care,28.678701839999995,77.0986079,OpenStreetMap
+OSM-hospital-way351075557,hospital,Dhanvantari Ayurvedic Hospital,28.670676019999995,77.1254826,OpenStreetMap
+OSM-hospital-way351121261,hospital,C.G.H.S. Maternity & Gynae Hospital,28.565480522222224,77.1768606888889,OpenStreetMap
+OSM-hospital-way351567938,hospital,Unnamed hospital,28.621514260000005,77.08163567999999,OpenStreetMap
+OSM-hospital-way351583520,hospital,Fortis Hospital,28.709233827083334,77.17026155833334,OpenStreetMap
+OSM-hospital-way352213720,hospital,The Leprosy Mission Community Hospital,28.6914577,77.3176984,OpenStreetMap
+OSM-hospital-way352280534,hospital,Unnamed hospital,28.666952,77.31155943076922,OpenStreetMap
+OSM-hospital-way352464765,hospital,Pushpanjali Medical Centre,28.654026499999997,77.30899466000001,OpenStreetMap
+OSM-hospital-way352548697,hospital,Shanti Mukund Hospital,28.64575074,77.3016523,OpenStreetMap
+OSM-hospital-way352781774,hospital,Holistic Skin Care,28.51929474,77.21437341999999,OpenStreetMap
+OSM-hospital-way352789067,hospital,Sawan Neelu Angel's Multispeciality Hospital,28.522124220000002,77.21509366,OpenStreetMap
+OSM-hospital-way352922509,hospital,Unnamed hospital,28.61870586,77.07806635333333,OpenStreetMap
+OSM-hospital-way352937312,hospital,Shankar Hospital,28.628112379999997,77.07254842,OpenStreetMap
+OSM-hospital-way38170365,hospital,Fortis Hospital,28.519179459999997,77.16032484,OpenStreetMap
+OSM-hospital-way386327383,hospital,"Government Maternity Hospital, Laxmi Nagar",28.635107060000003,77.27809054,OpenStreetMap
+OSM-hospital-way408034524,hospital,Delhi Cantonment General Hospital,28.59868652,77.12491646000001,OpenStreetMap
+OSM-hospital-way426529419,hospital,Chaudhary Eye Centre,28.6420528,77.24366742000001,OpenStreetMap
+OSM-hospital-way438994150,hospital,Pt. Madan Mohan Malviya Hospital,28.535567583333332,77.21384928333333,OpenStreetMap
+OSM-hospital-way44316348,hospital,Moolchand Khairati Ram Hospital,28.566324740000006,77.23521702,OpenStreetMap
+OSM-hospital-way454523330,hospital,Safdarjung Hospital,28.567194695454543,77.20483236818183,OpenStreetMap
+OSM-hospital-way454523333,hospital,Unnamed hospital,28.567602717647055,77.20073258235294,OpenStreetMap
+OSM-hospital-way464265895,hospital,Saint Stephen's Hospital,28.66638906842105,77.2141649894737,OpenStreetMap
+OSM-hospital-way531891636,hospital,Unnamed hospital,28.583279649999998,77.15054150000002,OpenStreetMap
+OSM-hospital-way531909670,hospital,Army Research and Referral Hospital,28.583228266666662,77.15704310833333,OpenStreetMap
+OSM-hospital-way532774412,hospital,Station Medicare Centre,28.57943624,77.12264276,OpenStreetMap
+OSM-hospital-way532890550,hospital,Station Medicare Center,28.5769252,77.0922978,OpenStreetMap
+OSM-hospital-way549601177,hospital,Unnamed hospital,28.529947119999996,77.32097362,OpenStreetMap
+OSM-hospital-way583665557,hospital,Triton Hospital,28.54729944,77.25466536,OpenStreetMap
+OSM-hospital-way584849988,hospital,Madhukar Rainbow Children's Hospital,28.529294633333333,77.20466463333334,OpenStreetMap
+OSM-hospital-way58763912,hospital,Bensups Hospital,28.5928056,77.0440833,OpenStreetMap
+OSM-hospital-way608825323,hospital,MCD Dispensary,28.736674700000002,77.19774485,OpenStreetMap
+OSM-hospital-way63522273,hospital,Batra Hospital,28.513939714285716,77.24531845714284,OpenStreetMap
+OSM-hospital-way662185788,hospital,Primary Health Centre,28.59147158,77.08184752999999,OpenStreetMap
+OSM-hospital-way712524970,hospital,Jeevan Anmol Hospital,28.605806200000004,77.2954814,OpenStreetMap
+OSM-hospital-way720714953,hospital,Madhav Nursing Home,28.6992286,76.99291382222223,OpenStreetMap
+OSM-hospital-way764098975,hospital,Walia Nursing Home,28.63305744285714,77.28071454285714,OpenStreetMap
+OSM-hospital-way764108581,hospital,Garg Hospital,28.653173879999997,77.29491906000001,OpenStreetMap
+OSM-hospital-way764108591,hospital,Parivar Seva Clinic,28.65214486,77.29460642000001,OpenStreetMap
+OSM-hospital-way764108592,hospital,Surya hospital,28.663031339999996,77.28577157999999,OpenStreetMap
+OSM-hospital-way764108599,hospital,Shri Ram Singh Hospital,28.660548780000006,77.28756352,OpenStreetMap
+OSM-hospital-way764108613,hospital,MCW Defence Colony,28.56769006,77.2340066,OpenStreetMap
+OSM-hospital-way765444353,hospital,Dr. Swati Srivastava | Gynecologist in Delhi,28.529192260000002,77.21374234,OpenStreetMap
+OSM-hospital-way767656280,hospital,Max Superspeciality Hospital,28.63324866428571,77.30937826428571,OpenStreetMap
+OSM-hospital-way78164568,hospital,Nayati Sunder Lal Jain Hospital,28.69210927142857,77.18120427142857,OpenStreetMap
+OSM-hospital-way782378314,hospital,Maharaja Agrasen Hospital,28.59368132,77.07841593999999,OpenStreetMap
+OSM-hospital-way78563271,hospital,"ESI Hospital, Rohini",28.72813046,77.12569547999999,OpenStreetMap
+OSM-hospital-way78786549,hospital,Babu Jagjivan Ram Memorial Hospital,28.734449870000002,77.172441,OpenStreetMap
+OSM-hospital-way80508232,hospital,Escorts Heart Institute,28.560213669999996,77.27369150000001,OpenStreetMap
+OSM-hospital-way80508236,hospital,Holy Family Hospital,28.562101128571424,77.27534782857143,OpenStreetMap
+OSM-hospital-way806702816,hospital,Anandam Psychiatry Center,28.663800560000006,77.1416461,OpenStreetMap
+OSM-hospital-way806826371,hospital,Galaxy Hospital,28.6529885,77.29496148,OpenStreetMap
+OSM-hospital-way806826401,hospital,Gopal Nursing Home,28.690887799999995,77.29147656,OpenStreetMap
+OSM-hospital-way806826410,hospital,Makkar Multispeciality Hospital,28.641069200000004,77.2823832,OpenStreetMap
+OSM-hospital-way806854615,hospital,Unnamed hospital,28.727186585714282,77.14274977142858,OpenStreetMap
+OSM-hospital-way80940708,hospital,Northern Railway Hospital,28.6622943125,77.2197174625,OpenStreetMap
+OSM-hospital-way816782228,hospital,Rajiv Gandhi Super Speciality Hospital,28.689674150000002,77.31606484,OpenStreetMap
+OSM-hospital-way816798914,hospital,Delhi State Cancer Institute,28.6865748,77.30884557499999,OpenStreetMap
+OSM-school-node11133971705,school,Unnamed school,28.5445054,77.0288535,OpenStreetMap
+OSM-school-node11697708204,school,Mission public school,28.5996273,77.057532,OpenStreetMap
+OSM-school-node11698041139,school,xtreme tennis academy,28.6037753,77.0512983,OpenStreetMap
+OSM-school-node11698566020,school,Jinwani public school,28.6000308,77.049833,OpenStreetMap
+OSM-school-node11846242020,school,New Sanik Public School,28.6071489,77.068435,OpenStreetMap
+OSM-school-node13823611701,school,Govt. Sarvodaya Bal vidyalaya,28.6543549,77.07325,OpenStreetMap
+OSM-school-node13823611705,school,MS public school,28.6726466,77.0690139,OpenStreetMap
+OSM-school-node13823611901,school,HBM PUBLIC SCHOOL,28.6708005,77.0689249,OpenStreetMap
+OSM-school-node13823614701,school,CRS public school,28.6724869,77.0698692,OpenStreetMap
+OSM-school-node1643999814,school,"Delhi Public School, Dwarka",28.6059739,77.0479506,OpenStreetMap
+OSM-school-node1764307594,school,Holy Cross School,28.6147687,76.9811687,OpenStreetMap
+OSM-school-node1772537472,school,Unnamed school,28.6182087,76.9837474,OpenStreetMap
+OSM-school-node1777019272,school,Krishna Model School,28.6060798,76.985117,OpenStreetMap
+OSM-school-node1810006797,school,Mitraon Govt School,28.6067575,76.9396906,OpenStreetMap
+OSM-school-node1810981109,school,Ujwa Govt School,28.5704851,76.9036618,OpenStreetMap
+OSM-school-node1810984760,school,Govt Primary School Malik Pur,28.551102,76.8999464,OpenStreetMap
+OSM-school-node1811065365,school,Govt Primary School DaryaPur,28.552763,76.9075424,OpenStreetMap
+OSM-school-node1813898671,school,Govt Senior Secondary School,28.6024715,76.9317444,OpenStreetMap
+OSM-school-node2408446930,school,Delhi International School,28.5642198,77.0578228,OpenStreetMap
+OSM-school-node2408447122,school,Paramount International School,28.5637249,77.0574223,OpenStreetMap
+OSM-school-node2408447131,school,Basava International School,28.5648745,77.055416,OpenStreetMap
+OSM-school-node2408447150,school,The Indian Heights School,28.5618483,77.0527569,OpenStreetMap
+OSM-school-node2408447819,school,Mount Carmel,28.560653,77.0586025,OpenStreetMap
+OSM-school-node4213529489,school,Swiss Cottage school,28.5157955,77.0502838,OpenStreetMap
+OSM-school-node4338782489,school,Evolution dance school,28.8032691,77.0512991,OpenStreetMap
+OSM-school-node4367444089,school,Dev Public School.,28.6304673,76.9685752,OpenStreetMap
+OSM-school-node4453247191,school,Modern school,28.5788563,77.0542962,OpenStreetMap
+OSM-school-node4453248791,school,Venkateshwara international school,28.5889898,77.0389764,OpenStreetMap
+OSM-school-node4453301889,school,Adarsh World School,28.5943755,77.0435682,OpenStreetMap
+OSM-school-node4462856989,school,Unnamed school,28.6331399,76.9537195,OpenStreetMap
+OSM-school-node4778391814,school,Government SChool,28.5611545,77.0591164,OpenStreetMap
+OSM-school-node4859916426,school,Sulabh Public School,28.597807,77.0799205,OpenStreetMap
+OSM-school-node5023155725,school,Unnamed school,28.5654935,77.0005244,OpenStreetMap
+OSM-school-node709795355,school,Government Boys and Girls Senior Secondary School,28.6114104,76.9877135,OpenStreetMap
+OSM-school-node762031791,school,Government(Bada school),28.7946905,77.0372885,OpenStreetMap
+OSM-school-node7636329586,school,Shaheed Captain Anuj Nayyar Government Boys Senior Secondary School,28.6255941,77.0927024,OpenStreetMap
+OSM-school-node8145754251,school,Green View Public School,28.6043448,77.0018985,OpenStreetMap
+OSM-school-relation18530696,school,New Arya Public School,28.61262077647059,77.0305656,OpenStreetMap
+OSM-school-relation2704295,school,Holy Cross School,28.61484627878788,76.9806452060606,OpenStreetMap
+OSM-school-relation2705594,school,Don Bosco Centre,28.61534651785714,76.98119664642856,OpenStreetMap
+OSM-school-way1028285649,school,GD Goenka Public School,28.720219816666667,77.06025208333334,OpenStreetMap
+OSM-school-way1076561233,school,KMS Primary,28.606149220000002,76.98544142,OpenStreetMap
+OSM-school-way1076561234,school,KMS Nursery,28.60650374,76.98517178,OpenStreetMap
+OSM-school-way1076561235,school,KMS Secondary,28.606138859999998,76.98513928,OpenStreetMap
+OSM-school-way1076800987,school,MCD primary Khaira,28.599211299999997,76.96783028,OpenStreetMap
+OSM-school-way1076800989,school,Shri Krishna,28.59862505714286,76.98088642857144,OpenStreetMap
+OSM-school-way1076800990,school,Rao Mohar,28.59842156,76.98167996,OpenStreetMap
+OSM-school-way1076800991,school,Rao Maan,28.59798558,76.98161032,OpenStreetMap
+OSM-school-way1076800994,school,Nav Uday,28.600826225,76.976168075,OpenStreetMap
+OSM-school-way1076800995,school,Govt. Boys Khaira,28.60052755454545,76.97554313636364,OpenStreetMap
+OSM-school-way1096874054,school,"School Of Specialized Excellence, Delhi Government School",28.722786980000002,77.0808039,OpenStreetMap
+OSM-school-way1151947494,school,St. Mary's Senior Secondary School,28.666082319999997,77.07936122,OpenStreetMap
+OSM-school-way1172313508,school,Unnamed school,28.560645120000004,77.05852890000001,OpenStreetMap
+OSM-school-way1174709235,school,Unnamed school,28.82931904,77.09479914,OpenStreetMap
+OSM-school-way1288662714,school,MCD Pratibha Vikas Vidyalaya Palam New,28.585770976000003,77.07379352800001,OpenStreetMap
+OSM-school-way1292111941,school,Jhori Mal International School,28.59538728571429,77.06851774285714,OpenStreetMap
+OSM-school-way1297687815,school,Adriel High,28.72523296,77.08882152000001,OpenStreetMap
+OSM-school-way1297701239,school,De Indian Public School,28.729349120000002,77.08785162000001,OpenStreetMap
+OSM-school-way1303267775,school,The Sovereign School,28.724461459999997,77.09286454,OpenStreetMap
+OSM-school-way1317873577,school,MCD School,28.612621660000002,77.04714414,OpenStreetMap
+OSM-school-way1321574340,school,"Kendriya Vidyalaya, Sector 25, Rohini",28.735640614285717,77.09264197142856,OpenStreetMap
+OSM-school-way134496049,school,M.L. Khanna D.A.V. Public School,28.589497755555556,77.06519748888888,OpenStreetMap
+OSM-school-way1349987784,school,MBD Arya Model School,28.61195493333333,77.03072332222223,OpenStreetMap
+OSM-school-way1363969233,school,Unnamed school,28.595085779999998,77.04307281999999,OpenStreetMap
+OSM-school-way1384672567,school,Sarvodaya Coeducational Vidyalaya Nizampur,28.721371400000006,76.96226408333332,OpenStreetMap
+OSM-school-way1384702826,school,Global Pratibha International School,28.5731243,77.07381071666667,OpenStreetMap
+OSM-school-way1394158702,school,Sanjeevan Public School,28.604324000000002,77.08542808000001,OpenStreetMap
+OSM-school-way1394162114,school,Jindal Public School,28.606248957142856,77.08217766428572,OpenStreetMap
+OSM-school-way1394899907,school,"Govt. Co-Edu Sr. Sec. School (Harewali, Delhi)",28.8354921,77.01675393999999,OpenStreetMap
+OSM-school-way1394902980,school,"Municipal Primary Co-Edu School (Harewali, Delhi)",28.83195981818182,77.00697043181819,OpenStreetMap
+OSM-school-way1415872511,school,"Vaid Pandit Khusi Ram Sarvodaya Boys Sr. Sec. School (Nangal Thakran, Delhi)",28.810074541666665,77.00322690833332,OpenStreetMap
+OSM-school-way1472153415,school,"CM Shri School (Dariyapur Gaon, Delhi)",28.80813927777778,77.01618545555556,OpenStreetMap
+OSM-school-way150880987,school,Modern Convent School,28.60312846923077,77.05118056923078,OpenStreetMap
+OSM-school-way150881520,school,S.D.M.C. Primary School,28.604585899999996,77.0491002,OpenStreetMap
+OSM-school-way150881783,school,Unnamed school,28.606403720000003,77.04810121,OpenStreetMap
+OSM-school-way150882113,school,Jinwani Public School,28.60018978,77.04978572,OpenStreetMap
+OSM-school-way151571787,school,Nursery Play School,28.60231108,77.04512632000001,OpenStreetMap
+OSM-school-way151571822,school,NK Bagrodia School,28.60225355,77.04652715,OpenStreetMap
+OSM-school-way154160586,school,Queens Valley School,28.578250125000004,77.07166437500001,OpenStreetMap
+OSM-school-way154326925,school,Unnamed school,28.63656315,77.0773555625,OpenStreetMap
+OSM-school-way154327264,school,Kerala School,28.63291148,77.07749709999999,OpenStreetMap
+OSM-school-way154327524,school,Holy Innocent's School,28.632019359999997,77.07552519999999,OpenStreetMap
+OSM-school-way156150419,school,Maxfort School,28.58858342857143,77.06812551428573,OpenStreetMap
+OSM-school-way167591466,school,DAV Centenary Public School,28.675990919999997,77.08600016,OpenStreetMap
+OSM-school-way167591469,school,Govt. Secondary School,28.67441526,77.08724365999998,OpenStreetMap
+OSM-school-way167992745,school,"MCD Primary , Roshanpura",28.6073986,76.98810713999998,OpenStreetMap
+OSM-school-way169425979,school,Unnamed school,28.611635485714288,76.98001981428571,OpenStreetMap
+OSM-school-way169848648,school,Govt School,28.54819964,76.89888899999998,OpenStreetMap
+OSM-school-way170236063,school,Unnamed school,28.6025001,76.93182386666668,OpenStreetMap
+OSM-school-way171438689,school,Queen Marry's,28.732611600000002,77.09437124,OpenStreetMap
+OSM-school-way171438693,school,Ryan International School,28.734367580000004,77.09402548,OpenStreetMap
+OSM-school-way171527942,school,Unnamed school,28.690630219999996,77.08129596,OpenStreetMap
+OSM-school-way171616390,school,Unnamed school,28.690589620000004,77.08350712000001,OpenStreetMap
+OSM-school-way171616394,school,Unnamed school,28.690557120000005,77.0852594,OpenStreetMap
+OSM-school-way171616398,school,Unnamed school,28.691676,77.07862451999999,OpenStreetMap
+OSM-school-way171616400,school,Unnamed school,28.692944599999997,77.087026,OpenStreetMap
+OSM-school-way171616401,school,Unnamed school,28.690676259999996,77.07946022,OpenStreetMap
+OSM-school-way171619889,school,Unnamed school,28.69494032,77.0834892,OpenStreetMap
+OSM-school-way171619891,school,Unnamed school,28.694910659999998,77.08528249999999,OpenStreetMap
+OSM-school-way171619892,school,Unnamed school,28.696638885714282,77.08362064285714,OpenStreetMap
+OSM-school-way171633225,school,Unnamed school,28.68927688,77.0908473,OpenStreetMap
+OSM-school-way171633227,school,Unnamed school,28.69043302,77.09087192,OpenStreetMap
+OSM-school-way171633228,school,Unnamed school,28.69608852,77.09340746000001,OpenStreetMap
+OSM-school-way171633229,school,Unnamed school,28.690363819999998,77.08887264,OpenStreetMap
+OSM-school-way171633230,school,Unnamed school,28.691677939999998,77.09090522,OpenStreetMap
+OSM-school-way171633233,school,Unnamed school,28.690527600000003,77.08701272,OpenStreetMap
+OSM-school-way171640369,school,Unnamed school,28.6889415,77.09217382,OpenStreetMap
+OSM-school-way171663389,school,Unnamed school,28.70692787272727,77.09016583636365,OpenStreetMap
+OSM-school-way171663390,school,Unnamed school,28.707417088888892,77.0905388888889,OpenStreetMap
+OSM-school-way171675032,school,Unnamed school,28.72059074,77.09420582,OpenStreetMap
+OSM-school-way171675033,school,Unnamed school,28.721901216666666,77.09499643333332,OpenStreetMap
+OSM-school-way171675034,school,Unnamed school,28.716216242857147,77.08581398571428,OpenStreetMap
+OSM-school-way171675036,school,Unnamed school,28.71581775,77.0831619,OpenStreetMap
+OSM-school-way172299274,school,Unnamed school,28.806694699999998,77.05421524,OpenStreetMap
+OSM-school-way172299275,school,Unnamed school,28.80405614,77.05453323999998,OpenStreetMap
+OSM-school-way172299276,school,Unnamed school,28.8066721,77.04977745000001,OpenStreetMap
+OSM-school-way174767576,school,Govt. Senior Secondary School Malikpur,28.55058618,76.90534543999999,OpenStreetMap
+OSM-school-way189430835,school,Bal Bharati School,28.5952428125,77.039636675,OpenStreetMap
+OSM-school-way189447670,school,Indraprashtha International Schoool,28.585624900000006,77.06212694,OpenStreetMap
+OSM-school-way189447985,school,Vandana International School,28.582148699999998,77.05893502,OpenStreetMap
+OSM-school-way189447986,school,Venkteshwara International School,28.584256299999996,77.05797510000001,OpenStreetMap
+OSM-school-way189450635,school,Delhi English Academy Public School,28.553433699999996,77.03766957499998,OpenStreetMap
+OSM-school-way189450636,school,New Era Public School,28.556213429999996,77.03936008,OpenStreetMap
+OSM-school-way200304514,school,Notre Dame School,28.613656036363636,76.9267962,OpenStreetMap
+OSM-school-way201289538,school,Unnamed school,28.61479602857143,76.98077342857142,OpenStreetMap
+OSM-school-way209295014,school,CRPF Public School,28.6015079,77.01724618,OpenStreetMap
+OSM-school-way209296170,school,Dwarka International School,28.598942575,77.04511311249999,OpenStreetMap
+OSM-school-way209507746,school,Unnamed school,28.585035216666668,77.05328134999999,OpenStreetMap
+OSM-school-way215160071,school,Unnamed school,28.57513366666667,77.04290583333334,OpenStreetMap
+OSM-school-way217422071,school,Unnamed school,28.599843299999996,76.98937532000001,OpenStreetMap
+OSM-school-way217603873,school,Govt. Sr Sec School,28.589620759999995,77.007467355,OpenStreetMap
+OSM-school-way217604802,school,Unnamed school,28.591394383333334,76.99911105,OpenStreetMap
+OSM-school-way217866658,school,Infant Jesus Public School,28.57796078,77.0074011,OpenStreetMap
+OSM-school-way221183522,school,Kendriya Vidyalaya,28.618341933333333,77.08632508888888,OpenStreetMap
+OSM-school-way221328215,school,St. Francis De Sales School,28.62470116,77.08006645999998,OpenStreetMap
+OSM-school-way221428710,school,SDMC Primary School,28.63096488,77.075815,OpenStreetMap
+OSM-school-way221595600,school,Unnamed school,28.61161936818182,76.98758391363637,OpenStreetMap
+OSM-school-way257886431,school,Unnamed school,28.625135160000003,77.0625904,OpenStreetMap
+OSM-school-way258861942,school,Unnamed school,28.586995433333332,77.08915976666667,OpenStreetMap
+OSM-school-way258902317,school,Unnamed school,28.612058471428576,77.08666671428571,OpenStreetMap
+OSM-school-way260301586,school,Unnamed school,28.61285486,77.04641855,OpenStreetMap
+OSM-school-way260309941,school,Adarsh Model School,28.615905199999997,77.05139908000001,OpenStreetMap
+OSM-school-way260463371,school,Unnamed school,28.610844879999995,77.07400884,OpenStreetMap
+OSM-school-way260925764,school,Government Senior Secondary School.,28.60866148571429,77.06703441428571,OpenStreetMap
+OSM-school-way260925766,school,Govt Co-Ed Sr. Sec school,28.610117375,77.069258325,OpenStreetMap
+OSM-school-way260950188,school,Gandhi Smarak Rashtra Shakti Vidhyalaya,28.63143918571428,77.0591947,OpenStreetMap
+OSM-school-way261067523,school,New Age Public School,28.646784059999998,77.03992381999998,OpenStreetMap
+OSM-school-way262560723,school,Ved Vyas DAV Public School,28.638425859999995,77.06141404,OpenStreetMap
+OSM-school-way262560731,school,Unnamed school,28.636677085714286,77.06397627142857,OpenStreetMap
+OSM-school-way262562919,school,Unnamed school,28.630436125,77.0664283375,OpenStreetMap
+OSM-school-way262562926,school,Unnamed school,28.629803009999996,77.06679308,OpenStreetMap
+OSM-school-way262562928,school,New Delhi Public School,28.629271769999995,77.06638582000001,OpenStreetMap
+OSM-school-way262565110,school,Unnamed school,28.63123018,77.07116736,OpenStreetMap
+OSM-school-way262565364,school,Unnamed school,28.64076438,77.06881362000001,OpenStreetMap
+OSM-school-way262567571,school,Saint Cecilia School,28.639284833333335,77.0721678,OpenStreetMap
+OSM-school-way262567575,school,Oxford Senior Secondary School,28.637892499999996,77.0714207111111,OpenStreetMap
+OSM-school-way262567578,school,Unnamed school,28.638023980000003,77.07587154000001,OpenStreetMap
+OSM-school-way262568466,school,National Girls Blind School,28.64213804,77.08146414000001,OpenStreetMap
+OSM-school-way262569720,school,Unnamed school,28.642591033333336,77.07432508333333,OpenStreetMap
+OSM-school-way262569723,school,Unnamed school,28.640979016666666,77.07844926666667,OpenStreetMap
+OSM-school-way262569726,school,Banasthali Public School,28.642235966666664,77.0778115,OpenStreetMap
+OSM-school-way262572483,school,Unnamed school,28.63818363333333,77.06761223333332,OpenStreetMap
+OSM-school-way262628288,school,Unnamed school,28.663951020000003,77.08176585999999,OpenStreetMap
+OSM-school-way262628289,school,Bosco Public School,28.667685340000002,77.08675654000001,OpenStreetMap
+OSM-school-way262646817,school,SS Mota Singh Model School,28.6730048,77.08205683333334,OpenStreetMap
+OSM-school-way262648108,school,Unnamed school,28.676494716666667,77.07860996666666,OpenStreetMap
+OSM-school-way262648509,school,Unnamed school,28.67782028,77.07872094,OpenStreetMap
+OSM-school-way262648510,school,Unnamed school,28.67619608,77.07935364000001,OpenStreetMap
+OSM-school-way262649724,school,Unnamed school,28.678842380000003,77.08333156,OpenStreetMap
+OSM-school-way262651674,school,Richmond Global School,28.67900492,77.08540647999999,OpenStreetMap
+OSM-school-way262656930,school,Unnamed school,28.665392916666665,77.08637506666668,OpenStreetMap
+OSM-school-way262656936,school,Unnamed school,28.664328166666667,77.08295423333333,OpenStreetMap
+OSM-school-way262657118,school,Unnamed school,28.659337479999998,77.08686578000001,OpenStreetMap
+OSM-school-way262895699,school,Unnamed school,28.67522312,77.0800088,OpenStreetMap
+OSM-school-way263160022,school,Unnamed school,28.64581332857143,77.05514517142856,OpenStreetMap
+OSM-school-way263160025,school,Unnamed school,28.637069500000003,77.05719888750001,OpenStreetMap
+OSM-school-way263160029,school,Unnamed school,28.64539534,77.05486396,OpenStreetMap
+OSM-school-way263160031,school,Unnamed school,28.6450685,77.05550818571427,OpenStreetMap
+OSM-school-way263173625,school,Kamal Public School,28.629274016666667,77.04256678333333,OpenStreetMap
+OSM-school-way263185322,school,Gagan Bharati School,28.632745819999997,77.04004264,OpenStreetMap
+OSM-school-way263196207,school,Raghubir Singh Modern School,28.632617314285714,77.04636918571428,OpenStreetMap
+OSM-school-way263199199,school,Sanjeevani School,28.638144399999998,77.03366818,OpenStreetMap
+OSM-school-way263209284,school,Unnamed school,28.643025271428574,77.03316108571428,OpenStreetMap
+OSM-school-way263229545,school,R.P Memorial Senior Secondary Public School,28.633633542857147,77.04125242857143,OpenStreetMap
+OSM-school-way263232426,school,High Rise School,28.63275606,77.03879285999999,OpenStreetMap
+OSM-school-way263274409,school,Unnamed school,28.6321331,77.02956105,OpenStreetMap
+OSM-school-way263313597,school,Unnamed school,28.6174871,77.0048726,OpenStreetMap
+OSM-school-way263313874,school,Unnamed school,28.620623180000003,76.99936686000001,OpenStreetMap
+OSM-school-way263377749,school,"Pradhan Mantri Shri Jawahar Navodaya Vidyalaya, Jaffarpur Kalan",28.59368185625,76.90735745,OpenStreetMap
+OSM-school-way263385573,school,Good Samaritan School,28.58197584285714,76.87720579999998,OpenStreetMap
+OSM-school-way263591233,school,Unnamed school,28.645352666666664,77.07306291666666,OpenStreetMap
+OSM-school-way263591769,school,Colonel Child Bloom School,28.62817556,76.96525666,OpenStreetMap
+OSM-school-way264726375,school,Pragati Public School,28.599038,77.03383260000001,OpenStreetMap
+OSM-school-way265203367,school,Unnamed school,28.638934140000003,77.09216932,OpenStreetMap
+OSM-school-way265203369,school,Government Sarvodaya Bal Vidyalaya,28.6410910625,77.08970587499999,OpenStreetMap
+OSM-school-way265203370,school,Unnamed school,28.639665459999996,77.09251948,OpenStreetMap
+OSM-school-way265203374,school,Sarvodaya Bal Vidyalaya Number 2,28.641480583333333,77.09086436666666,OpenStreetMap
+OSM-school-way279569846,school,Vishwa Bharati Public School,28.592638799999996,77.06934194,OpenStreetMap
+OSM-school-way279569848,school,Gov't. Co-Ed. Sr. Sec. School,28.591239557142853,77.06264877142857,OpenStreetMap
+OSM-school-way279962764,school,Mount Carmel Junior Wing,28.561660059999998,77.05993086,OpenStreetMap
+OSM-school-way279962768,school,Unnamed school,28.563630833333335,77.05724208333332,OpenStreetMap
+OSM-school-way279962769,school,Unnamed school,28.561227275,77.0592362125,OpenStreetMap
+OSM-school-way279962775,school,Unnamed school,28.556515044444446,77.05538254444443,OpenStreetMap
+OSM-school-way294303084,school,St. John Institute,28.772640857894736,77.0976000105263,OpenStreetMap
+OSM-school-way342554680,school,Mota Singh School,28.62489782,77.07907150000001,OpenStreetMap
+OSM-school-way350587517,school,Amar Bharti School,28.613018340000004,77.05121044,OpenStreetMap
+OSM-school-way350587861,school,Ring Midways Public School,28.610844859999997,77.05158334000001,OpenStreetMap
+OSM-school-way408822673,school,Government Co-Ed Secondary School,28.594329616666666,77.06428451666666,OpenStreetMap
+OSM-school-way533150331,school,Deep Parmarth Vidyalaya,28.585923379999997,77.0824182,OpenStreetMap
+OSM-school-way533150332,school,Sarvodaya Vidyalaya,28.585191241666664,77.08330389166666,OpenStreetMap
+OSM-school-way533150333,school,Goverment Boys Senior Secondary School,28.584382800000004,77.08446928,OpenStreetMap
+OSM-school-way58472992,school,Shaadi mandap,28.64833831666667,77.04188236666667,OpenStreetMap
+OSM-school-way60882617,school,Unnamed school,28.79520234285714,77.03763260000001,OpenStreetMap
+OSM-school-way662185763,school,Sarvodaya Bal Vidyalaya No. 2,28.58694885,77.0884891,OpenStreetMap
+OSM-school-way662185786,school,Unnamed school,28.5889513,77.08177061250001,OpenStreetMap
+OSM-school-way669585614,school,Happy Model School,28.630824033333333,77.09215195555556,OpenStreetMap
+OSM-school-way720714619,school,Ganga International School,28.707322807692304,76.9821886,OpenStreetMap
+OSM-school-way782308603,school,Icon International School,28.595797700000002,77.06802576,OpenStreetMap
+OSM-school-way782378315,school,Government Co-Ed Secondary School,28.59287441666667,77.08149176666666,OpenStreetMap
+OSM-school-way782383623,school,Government Co-Ed Senior Secondary School,28.59933712,77.069023,OpenStreetMap
+OSM-school-way782397140,school,MDH International School,28.592296779999998,77.06079236,OpenStreetMap
+OSM-school-way782404747,school,B.G.S. International Public School,28.599147471428573,77.05685748571429,OpenStreetMap
+OSM-school-way782404748,school,Great Mission Public School,28.599686079999998,77.05761402,OpenStreetMap
+OSM-school-way782588780,school,Kendriya Vidyalaya,28.596287640000003,77.05357443999999,OpenStreetMap
+OSM-school-way786587593,school,SAM International School,28.5904135,77.03922462,OpenStreetMap
+OSM-school-way78881660,school,Vikas Bharti,28.727881439999997,77.08830316000001,OpenStreetMap
+OSM-school-way78881684,school,Prince Public School,28.72851136,77.08410033999999,OpenStreetMap
+OSM-school-way78881686,school,The Heritage School,28.7213926,77.08259002,OpenStreetMap
+OSM-school-way78881746,school,Maxfort School Rohini,28.722406379999995,77.08046666,OpenStreetMap
+OSM-school-way78881751,school,Delhi Public School,28.72637218571429,77.08702017142856,OpenStreetMap
+OSM-school-way78881831,school,Indian Convent School,28.72600582,77.08491014,OpenStreetMap
+OSM-school-way789655296,school,Unnamed school,28.590063333333333,77.08985973333334,OpenStreetMap
+OSM-school-way876138067,school,Sat Saheb Public School,28.6114603125,77.04967186249999,OpenStreetMap
+OSM-school-way877433333,school,Vagishwari School,28.614925457142856,77.04953162857143,OpenStreetMap
+OSM-school-way952454481,school,Unnamed school,28.608056585714284,77.04264434285713,OpenStreetMap
+OSM-school-way952454487,school,MRV School,28.602319049999995,77.0375341,OpenStreetMap

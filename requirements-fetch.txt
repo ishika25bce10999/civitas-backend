@@ -1,0 +1,6 @@
+pystac-client>=0.8
+planetary-computer>=1.0
+odc-stac>=0.3.10
+xarray>=2024.1
+dask[array]>=2024.1
+osmnx>=2.0

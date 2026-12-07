@@ -1,0 +1,30 @@
+{
+  "source": "import_osm_cache.py",
+  "files_used": [
+    "482bf15ab111c3f86eafacd4cff6a446afdb55f2.json",
+    "5003b689eea499902e2f01e8325381ea82ac9b65.json",
+    "543bccb38023d6ae696e07f99562a94322223c09.json",
+    "8d0dfe55f95d4f814eed87dbae3a5192bfa4a3d1.json",
+    "bc08d1886983a0a8cc114b065c451c1a4d8c0a93.json",
+    "e32f7d50286b0dd974ff85f159fac54d4df74b1e.json",
+    "ece832e8470a298590984e8e7a18cd9283d403ab.json"
+  ],
+  "complete_types": [
+    "hospital"
+  ],
+  "partial_types": {
+    "school": {
+      "missing_quadrants": [
+        "south-east",
+        "north-east"
+      ],
+      "counts": {
+        "south-west": 161,
+        "south-east": 0,
+        "north-west": 68,
+        "north-east": 7
+      }
+    }
+  },
+  "note": "complete types feed access_score; partial types are listed but not scored. Run fetch_osm.py for the rest."
+}
